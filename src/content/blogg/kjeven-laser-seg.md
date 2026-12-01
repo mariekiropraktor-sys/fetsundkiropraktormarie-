@@ -1,7 +1,7 @@
 ---
 title: "Kjeven låser seg – hva skjer, og hva kan du gjøre?"
-seoTittel: "Kjeven låser seg? Årsaker, råd og når du bør få hjelp"
-description: "Låser kjeven seg, eller får du ikke gapt helt? Les hvorfor det skjer, hva du kan gjøre selv og når du bør få hjelp. Kiropraktor Marie i Fetsund."
+seoTittel: "Låst kjeve – kjeven låser seg: årsaker og råd"
+description: "Låst kjeve eller låsning i kjeven? Les om vanlige årsaker, hva du selv kan gjøre og når du bør kontakte lege eller kiropraktor. Bestill time i Fetsund."
 kortFortalt:
   - "At kjeven låser seg skyldes oftest den lille skiven i kjeveleddet eller stramme tyggemuskler – sjelden noe farlig."
   - "Det er forskjell på å ikke få åpnet munnen (vanligst) og å ikke få lukket den (trenger rask hjelp)."
