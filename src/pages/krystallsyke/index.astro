@@ -85,6 +85,31 @@ const faqLd = {
     />
   </SideHode>
 
+  <!-- Hvorfor komme til meg: kort om kompetanse, rett etter innledningen (særlig for dem som kommer fra annonser). -->
+  <section class="section wrap grid-2 kompetanse">
+    <img
+      class="photo"
+      src="/bilder/marie-vng-briller.webp"
+      alt="Marie Hermansen med VNG-briller i klinikken"
+      width="707"
+      height="703"
+      loading="lazy"
+    />
+    <div class="prose">
+      <h2>Svimmelhet og krystallsyke er mitt hovedfelt</h2>
+      <p>
+        Jeg er kiropraktor, autorisert i 2015, og har over ti års erfaring med svimmelhet og vestibulær rehabilitering.
+        Jeg har tatt kurs i krystallsyke, svimmelhet og vestibulær rehabilitering, og møter pasienter med krystallsyke
+        hver uke.
+      </p>
+      <p>
+        Jeg har også laget <a href="https://www.krystallsykehjelpen.no/">Krystallsykehjelpen.no</a>, der jeg skriver og
+        kvalitetssikrer fagstoffet om krystallsyke.
+      </p>
+      <p><a href="/om-marie-hermansen/">Les mer om meg og etterutdanningen min</a></p>
+    </div>
+  </section>
+
   <section class="section section--white">
     <div class="wrap prose">
       <h2>Hva er krystallsyke?</h2>
@@ -179,6 +204,21 @@ const faqLd = {
 </Layout>
 
 <style>
+  .kompetanse .photo {
+    max-width: 360px;
+    justify-self: center;
+  }
+  /* På mobil: teksten først og et mindre bilde, så det ikke blir to store bilder etter hverandre. */
+  @media (max-width: 760px) {
+    .kompetanse {
+      gap: 20px;
+    }
+    .kompetanse .photo {
+      order: 2;
+      max-width: 200px;
+    }
+  }
+
   /* Toppbilde: kvinnen står til høyre i bildet, så utsnittet holdes der på smale skjermer */
   .krystall-hero {
     width: 100%;
