@@ -3,14 +3,14 @@ seoTittel: "Krystallsyke (BPPV) – behandling"
 beskrivelse: "Svimmel når du snur deg i sengen? Kiropraktor Marie Hermansen i Fetsund undersøker og behandler krystallsyke (BPPV) med VNG-briller og reposisjoneringsmanøvre."
 tittel: "Krystallsyke (BPPV)"
 ingress: "Svimmel når du snur deg i sengen eller reiser deg opp? Det kan være krystallsyke – en av de vanligste årsakene til svimmelhet. Symptomene kan være dramatiske, men tilstanden er som regel ufarlig og kan ofte behandles effektivt."
-kompetanse: |
+kompetanse: |-
   ## Svimmelhet og krystallsyke er mitt hovedfelt
 
   Jeg er kiropraktor, autorisert i 2015, og har over ti års erfaring med svimmelhet og vestibulær rehabilitering. Jeg har tatt kurs i krystallsyke, svimmelhet og vestibulær rehabilitering, og møter pasienter med krystallsyke hver uke.
 
   Jeg har også laget [Krystallsykehjelpen.no](https://www.krystallsykehjelpen.no/), der jeg skriver og kvalitetssikrer fagstoffet om krystallsyke.
 
-  [Les mer om meg og etterutdanningen min](/om-marie-hermansen/)
+  [Les mer om meg og kompetansen min](/om-marie-hermansen/)
 omKrystallsyke: |
   ## Hva er krystallsyke?
 
@@ -70,3 +70,5 @@ kilder: |
 bestillTittel: "Mistenker du krystallsyke?"
 bestillTekst: "Tidlig undersøkelse gir ofte raskere bedring. Bestill en svimmelhetsundersøkelse, så finner vi ut hva som skjer."
 ---
+
+
