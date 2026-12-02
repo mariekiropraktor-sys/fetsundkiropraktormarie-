@@ -86,4 +86,68 @@ const fagomrade = defineCollection({
   }),
 });
 
-export const collections = { blogg, svimmelhet, behandlingsmetode, fagomrade };
+// Faste sider der koden styrer oppsettet, men tekstene ligger her (redigeres i Kommandosentralen).
+// Én mappe per side: src/content/faste/<side>/innhold.md. Felt merket .describe("markdown")
+// er Markdown-tekst (overskrifter med ##, lister, lenker). Koder som {klinikk} og
+// {pris:Svimmelhetsundersøkelse} byttes ut fra src/data/site.ts (se src/lib/md.ts).
+const sporsmal = z.array(z.object({ sporsmal: z.string(), svar: z.string() })).default([]);
+const fast = (mappe: string) => glob({ pattern: "innhold.md", base: `./src/content/faste/${mappe}` });
+
+const sideKrystallsyke = defineCollection({
+  loader: fast("krystallsyke"),
+  schema: z.object({
+    seoTittel: z.string(), // tittelen Google viser
+    beskrivelse: z.string(), // teksten Google viser under tittelen
+    tittel: z.string(), // overskriften øverst på siden
+    ingress: z.string(), // teksten under overskriften ({klinikk} blir klinikknavnet)
+    kompetanse: z.string().describe("markdown"), // boksen med bilde av Marie rett under toppen
+    omKrystallsyke: z.string().describe("markdown"), // fra «Hva er krystallsyke?» til bestillingsknappen
+    behandling: z.string().describe("markdown"), // etter bestillingsknappen
+    lesMer: z.string().describe("markdown"), // den lyse boksen med lenker til Krystallsykehjelpen
+    narHjelp: z.string().describe("markdown"), // «Når bør du oppsøke hjelp?»
+    faq: sporsmal,
+    kilder: z.string().describe("markdown"), // nummerert liste med kildene
+    bestillTittel: z.string(), // overskrift i bestillingsfeltet nederst
+    bestillTekst: z.string().optional(), // tekst i bestillingsfeltet nederst
+  }),
+});
+
+const sideSvimmelhet = defineCollection({
+  loader: fast("svimmelhet"),
+  schema: z.object({
+    seoTittel: z.string(), // tittelen Google viser
+    beskrivelse: z.string(), // teksten Google viser under tittelen
+    tittel: z.string(), // overskriften øverst på siden
+    ingress: z.string(), // teksten under overskriften ({klinikk} blir klinikknavnet)
+    typer: z.array(z.object({ navn: z.string(), tekst: z.string(), lenke: z.string() })).default([]), // kortene under toppen
+    forklaring: z.string().describe("markdown"), // den hvite delen under kortene
+    undersokelse: z.string().describe("markdown"), // ved siden av bildet. {pris:Svimmelhetsundersøkelse} viser prisen fra prislisten
+    narUndersokt: z.string().describe("markdown"), // «Når bør du få svimmelheten undersøkt?»
+    akutt: z.string().describe("markdown"), // den oransje boksen (ring 113)
+    faq: sporsmal,
+    bestillTittel: z.string(), // overskrift i bestillingsfeltet nederst
+    bestillTekst: z.string().optional(), // tekst i bestillingsfeltet nederst
+  }),
+});
+
+const sideOmMarie = defineCollection({
+  loader: fast("om-marie"),
+  schema: z.object({
+    seoTittel: z.string(), // tittelen Google viser
+    beskrivelse: z.string(), // teksten Google viser under tittelen
+    tittel: z.string(), // overskriften øverst på siden
+    ingress: z.string(), // teksten under overskriften ({klinikk} blir klinikknavnet)
+    hvemErJeg: z.string().describe("markdown"), // første hvite del
+    vng: z.string().describe("markdown"), // ved siden av bildet med VNG-briller
+    allmenn: z.string().describe("markdown"), // «Også allmennkiropraktor» (listen over metoder kommer etter)
+    slikJobber: z.string().describe("markdown"), // ved siden av bildet fra behandlingsrommet
+    etterutdanning: z.string().describe("markdown"), // før kurslisten
+    kurs: z.array(z.object({ ar: z.string(), tekst: z.string() })).default([]), // kurslisten med årstall
+    etterKurs: z.string().describe("markdown"), // etter kurslisten
+    utenfor: z.string().describe("markdown"), // «Utenfor klinikken»
+    bestillTittel: z.string(), // overskrift i bestillingsfeltet nederst
+    bestillTekst: z.string().optional(), // tekst i bestillingsfeltet nederst
+  }),
+});
+
+export const collections = { blogg, svimmelhet, behandlingsmetode, fagomrade, sideKrystallsyke, sideSvimmelhet, sideOmMarie };

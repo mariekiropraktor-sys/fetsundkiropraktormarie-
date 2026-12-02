@@ -41,6 +41,13 @@ src/components/Kart.astro  # Google-kart som lastes først ved klikk (personvern
 vercel.json             # 301-videresendinger fra gamle WordPress-adresser
 ```
 
+## Faste sider med redigerbar tekst (besluttet 2. des. 2026)
+- /krystallsyke/, /svimmelhet/ og /om-marie-hermansen/: oppsett, bilder og knapper i `src/pages/…`, tekstene i
+  `src/content/faste/<side>/innhold.md` (samlingene sideKrystallsyke, sideSvimmelhet, sideOmMarie). Redigeres i Kommandosentralen.
+- Felt merket `.describe("markdown")` er Markdown, gjøres om med `md()`/`mdKort()` i `src/lib/md.ts`.
+  Koder: `{klinikk}`, `{telefon}`, `{pris:Timetype}` hentes fra site.ts.
+- Nye felt/sider: oppdater content.config.ts og kjør `node scripts/hent-astro-skjema.mjs ../fetsundkiropraktormarie- marie` i kommandosentral.
+
 ## Design
 Fra designlerretet «Valgt retning» (kombinasjon av forslag A og B).
 - Farger: `--ink` #101923, `--bg` #eef2f7, `--teal` #0b6e81 (knapper/lenker),

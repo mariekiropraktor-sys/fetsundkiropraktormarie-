@@ -1,17 +1,25 @@
 ---
+// /om-marie-hermansen/ – tekstene ligger i src/content/faste/om-marie/innhold.md
+// (redigeres i Kommandosentralen). Oppsett, bilder og metodelisten styres her.
 import SideHode from "../../components/SideHode.astro";
 import Layout from "../../layouts/Layout.astro";
 import BookingCTA from "../../components/BookingCTA.astro";
+import { getEntry } from "astro:content";
 import { site, andreMetoder } from "../../data/site";
+import { md, fyllInn } from "../../lib/md";
+
+const side = await getEntry("sideOmMarie", "innhold");
+if (!side) throw new Error("Fant ikke src/content/faste/om-marie/innhold.md");
+const d = side.data;
 ---
 
 <Layout
-  title="Om Marie Hermansen – kiropraktor i Fetsund"
-  description="Marie Hermansen er kiropraktor og gründer av Fetsund Kiropraktorsenter, med særlig kompetanse på svimmelhet, krystallsyke og nakkeplager."
+  title={d.seoTittel}
+  description={d.beskrivelse}
 >
   <SideHode
-    tittel="Hei, jeg er Marie"
-    ingress={`Jeg er kiropraktor, og eier og gründer av ${site.klinikk}. Jeg hjelper deg med alt fra vond nakke og hodepine til svimmelhet – feltet jeg har fordypet meg mest i.`}
+    tittel={d.tittel}
+    ingress={fyllInn(d.ingress)}
     smuler={[{ navn: "Om Marie" }]}
   >
     <div class="btn-row">
@@ -30,35 +38,7 @@ import { site, andreMetoder } from "../../data/site";
   </SideHode>
 
   <section class="section section--white">
-    <div class="wrap prose om-tekst">
-      <h2>Hvem er jeg</h2>
-      <p>
-        Jeg ble autorisert som kiropraktor i 2015 og har siden jobbet med pasienter i alle aldre – fra
-        idrettsutøvere og folk i fullt arbeid til seniorer. I dag driver jeg {site.klinikk}, der jeg jobber sammen
-        med kiropraktor Sara Nordanger.
-      </p>
-      <p>
-        Som kiropraktor har jeg både sykmeldingsrett og henvisningsrett. Jeg kan sykmelde deg ved behov, og henvise
-        til MR, røntgen og spesialist uten at du må via fastlegen først.
-      </p>
-      <p>Jeg er medlem av Norsk Kiropraktorforening og følger foreningens faglige og etiske retningslinjer.</p>
-
-      <h2>Svimmelhet – feltet jeg har fordypet meg mest i</h2>
-      <p>
-        Svimmelhet kan være skremmende, og mange går lenge uten å få en forklaring. Gjennom omfattende kursing i
-        svimmelhet, krystallsyke og vestibulær rehabilitering har jeg lært å skille mellom de ulike typene – og det er
-        nøkkelen til riktig behandling.
-      </p>
-      <p>Jeg utreder og behandler blant annet:</p>
-      <ul>
-        <li><a href="/krystallsyke/">Krystallsyke (BPPV)</a></li>
-        <li><a href="/svimmelhet/nakkesvimmelhet/">Nakkesvimmelhet</a></li>
-        <li><a href="/svimmelhet/vestibulaer-migrene/">Vestibulær migrene</a></li>
-        <li><a href="/svimmelhet/pppd/">PPPD (vedvarende svimmelhet)</a></li>
-        <li><a href="/svimmel-eller-usto-vanlige-arsaker-undersokelser-og-behandling/">Ustøhet og balanseproblemer</a></li>
-        <li><a href="/krystallsyken-hos-de-eldre-vanligere-enn-mange-tror/">Svimmelhet hos eldre</a></li>
-      </ul>
-    </div>
+    <div class="wrap prose om-tekst" set:html={md(d.hvemErJeg)} />
   </section>
 
   <section class="section wrap grid-2">
@@ -70,28 +50,12 @@ import { site, andreMetoder } from "../../data/site";
       height="703"
       loading="lazy"
     />
-    <div class="prose">
-      <h2>VNG-briller gjør diagnosen sikrere</h2>
-      <p>
-        Til undersøkelsen bruker jeg VNG-briller. De fanger opp små øyebevegelser som ikke synes med det blotte øyet,
-        og viser hvor problemet sitter. Det gjør diagnosen sikrere og behandlingen mer målrettet.
-      </p>
-      <p>
-        Kan jeg ikke hjelpe deg, eller tyder noe på at svimmelheten bør utredes videre, henviser jeg til fastlege,
-        øre-nese-hals-lege eller nevrolog.
-      </p>
-    </div>
+    <div class="prose" set:html={md(d.vng)} />
   </section>
 
   <section class="section section--white">
     <div class="wrap prose om-tekst">
-      <h2>Også allmennkiropraktor</h2>
-      <p>
-        De fleste som kommer til meg har helt vanlige muskel- og leddplager. Jeg behandler alt fra akutte smerter til
-        langvarige plager i nakke, rygg, kjeve, skulder og bekken, og har også særlig interesse for hofte- og
-        knesmerter, hodepine og senebetennelser.
-      </p>
-      <p>Behandlingen settes sammen etter det undersøkelsen viser. Jeg bruker blant annet:</p>
+      <Fragment set:html={md(d.allmenn)} />
       <ul>
         <li>Kiropraktisk manipulasjon og mobilisering</li>
         <li>Nålebehandling (tørrnåling)</li>
@@ -102,21 +66,7 @@ import { site, andreMetoder } from "../../data/site";
     </div>
     <!-- Slik jobber jeg: tekst til venstre, bilde fra behandlingsrommet til høyre -->
     <div class="wrap grid-2 slik-jobber">
-      <div class="prose">
-      <h2>Slik jobber jeg</h2>
-      <p>
-        <strong>Grundig først.</strong> Vi starter alltid med en samtale og en undersøkelse. Jeg vil forstå hvorfor du
-        har vondt eller er svimmel, ikke bare behandle symptomene.
-      </p>
-      <p>
-        <strong>Tilpasset deg.</strong> Ikke alt må «knekkes». Jeg tilpasser behandlingen etter hva du tåler og føler
-        deg trygg på, uansett alder.
-      </p>
-      <p>
-        <strong>Du skal klare deg selv.</strong> Du får øvelser og råd du kan bruke hjemme. Målet er at du blir bedre
-        – ikke bare i dag, men også på sikt.
-      </p>
-      </div>
+      <div class="prose" set:html={md(d.slikJobber)} />
       <img
         class="photo"
         src="/bilder/marie-klinikk-ryggrad.webp"
@@ -130,44 +80,17 @@ import { site, andreMetoder } from "../../data/site";
 
   <section class="section" id="etterutdanning">
     <div class="wrap prose om-tekst">
-      <h2>Etterutdanning innen svimmelhet</h2>
-      <p>
-        Jeg har hatt svimmelhet som faglig interesse siden studietiden, og har jobbet målrettet med svimmelhet og
-        krystallsyke (BPPV) i mange år. Etterutdanningen min omfatter blant annet:
-      </p>
+      <Fragment set:html={md(d.etterutdanning)} />
       <ul class="kursliste">
-        <li><span class="kursliste__ar">2018</span> Seminar om kronisk BPPV ved OsloMet</li>
-        <li>
-          <span class="kursliste__ar">ca. 2018–2019</span> Kurs i svimmelhet og funksjonell nevrologi ved
-          Neuroseminars, med Darren Barnes-Heath og Nicole Oliver
-        </li>
-        <li>
-          <span class="kursliste__ar">ca. 2018–2019</span> Kurs i svimmelhet ved Klinikk for Alle, med osteopat Niclas
-          Skärström
-        </li>
-        <li><span class="kursliste__ar">2025</span> «Svimmelhet i praksis», Norsk Kiropraktorforening</li>
-        <li><span class="kursliste__ar">2026</span> Vestibulær rehabilitering</li>
+        {
+          d.kurs.map((k) => (
+            <li>
+              <span class="kursliste__ar">{k.ar}</span> {fyllInn(k.tekst)}
+            </li>
+          ))
+        }
       </ul>
-      <p>Fagkongresser og høstkurs i Norsk Kiropraktorforening har i tillegg inkludert foredrag om akutt svimmelhet og krystallsyke.</p>
-
-      <h2>Der jeg lærer mest</h2>
-      <p>
-        Kurs gir et godt grunnlag, men det meste har jeg lært på egen hånd. Jeg leser regelmessig forskningsartikler og
-        fagstoff om svimmelhet, og følger med på nye retningslinjer, studier og behandlingsmetoder.
-      </p>
-      <p>
-        Det jeg lærer, samler jeg i <a href={site.krystallsykehjelpen}>Krystallsykehjelpen</a>, en stor
-        kunnskapsbase om krystallsyke og svimmelhet med forklaringer, øvelser og videoer. Å skrive kunnskapen ned for
-        pasienter tvinger meg til å forstå den skikkelig. Det er nok der jeg har lært desidert mest, og det er den
-        kunnskapen du får med deg inn på behandlingsrommet.
-      </p>
-
-      <h2>Annen etterutdanning</h2>
-      <p>
-        Kurs i dry needling (2015), hodepine, kjeveleddsplager (TMD), ultralyd og muskel- og skjeletthelse, i tillegg
-        til jevnlige fagkongresser og kurs i regi av Norsk Kiropraktorforening. Oppdatert kurs i førstehjelp og
-        hjertestarter (2025).
-      </p>
+      <Fragment set:html={md(d.etterKurs)} />
     </div>
   </section>
 
@@ -175,20 +98,7 @@ import { site, andreMetoder } from "../../data/site";
   <section class="section section--white" id="utenfor-klinikken">
     <div class="wrap grid-2 personlig">
       <div class="prose">
-        <h2>Utenfor klinikken</h2>
-        <p>
-          Jeg er født og oppvokst i Gansdalen, bare sju minutter fra klinikken. {site.klinikk} ligger altså i mitt
-          eget nærmiljø.
-        </p>
-        <p>
-          Hjemme bor jeg med samboeren min og hunden vår, Luna. Har du vært hos meg, har du kanskje møtt henne
-          allerede.
-        </p>
-        <p>
-          Jeg er glad i å løpe og holde meg i form, helst ute i naturen, og trives godt på hesteryggen. Ellers er jeg
-          frivillig i Røde Kors, og setter pris på en tur i teateret, gode middager med venner og å reise med
-          samboeren min.
-        </p>
+        <Fragment set:html={md(d.utenfor)} />
         <img
           class="photo personlig__lop"
           src="/bilder/marie-loper.webp"
@@ -209,7 +119,7 @@ import { site, andreMetoder } from "../../data/site";
     </div>
   </section>
 
-  <BookingCTA tittel="Vil du komme til meg?" />
+  <BookingCTA tittel={d.bestillTittel} tekst={d.bestillTekst} />
 </Layout>
 
 <style>

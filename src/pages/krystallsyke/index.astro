@@ -1,73 +1,34 @@
 ---
+// /krystallsyke/ – tekstene ligger i src/content/faste/krystallsyke/innhold.md
+// (redigeres i Kommandosentralen). Oppsett, bilder og knapper styres her.
 import SideHode from "../../components/SideHode.astro";
 import Layout from "../../layouts/Layout.astro";
 import BookingCTA from "../../components/BookingCTA.astro";
+import { getEntry } from "astro:content";
 import { site } from "../../data/site";
+import { md, mdKort, fyllInn } from "../../lib/md";
 
-const faq = [
-  {
-    q: "Kan krystallsyke gå over av seg selv?",
-    a: "Ja. Hos mange gir den seg etter dager eller uker. Med riktig manøver blir de fleste likevel bedre mye raskere, og slipper å gå svimle i mellomtiden.",
-  },
-  {
-    q: "Hvor lenge varer krystallsyke?",
-    a: "Selve anfallet varer noen sekunder, sjelden over ett minutt. Hvor lenge plagene varer totalt, varierer fra én dag til flere uker uten behandling.",
-  },
-  {
-    q: "Er krystallsyke farlig?",
-    a: "Nei, den gir ingen varig skade på balanseorganet eller hjernen. Men den øker risikoen for fall, særlig hos eldre, og kan være svært ubehagelig.",
-  },
-  {
-    q: "Kan krystallsyke komme tilbake?",
-    a: "Ja. Rundt halvparten får et nytt anfall i løpet av noen år. Det betyr ikke at behandlingen mislyktes, bare at nye krystaller har løsnet. Et tilbakefall behandles på samme måte.",
-  },
-  {
-    q: "Hva om krystallsyken ikke går over?",
-    a: "Langvarig krystallsyke skyldes ofte at krystallene sitter i en annen buegang enn antatt, at de sitter fast, eller at begge ører er rammet. Noen får også en vedvarende gynging (PPPD) etter at krystallene er på plass. Da trenger du en ny, grundig undersøkelse.",
-  },
-  {
-    q: "Hjelper Epleys manøver alle?",
-    a: "Nei. Epleys manøver virker når krystallene sitter i bakre buegang. Sitter de i en annen buegang, trengs en annen manøver.",
-  },
-  {
-    q: "Kan jeg gjøre øvelser hjemme?",
-    a: "Ja, når du vet hvilken buegang og hvilket øre det gjelder. Gjør du feil øvelse, kan den ha liten effekt eller gjøre plagene mer langvarige.",
-  },
-  {
-    q: "Hvor mange behandlinger trenger jeg?",
-    a: "Mange blir mye bedre etter én behandling. Andre trenger to–tre, særlig hvis krystallene flytter seg mellom buegangene eller begge ører er rammet.",
-  },
-  {
-    q: "Kan jeg kjøre bil når jeg har krystallsyke?",
-    a: "Blir du svimmel når du snur hodet, bør du vente med å kjøre til det er under kontroll. Er du usikker, spør meg når du er her.",
-  },
-  {
-    q: "Kan stress gi krystallsyke?",
-    a: "Stress får ikke krystallene til å løsne, men mange kjenner at svimmelheten blir verre når de er stresset eller sover dårlig.",
-  },
-  {
-    q: "Er all svimmelhet krystallsyke?",
-    a: "Nei. Vestibulær migrene, PPPD, vestibularisnevritt, Ménières sykdom og enkelte nevrologiske tilstander kan gi lignende symptomer. Derfor er en grundig undersøkelse viktig.",
-  },
-];
+const side = await getEntry("sideKrystallsyke", "innhold");
+if (!side) throw new Error("Fant ikke src/content/faste/krystallsyke/innhold.md");
+const d = side.data;
 
 const faqLd = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+  mainEntity: d.faq.map((f) => ({ "@type": "Question", name: f.sporsmal, acceptedAnswer: { "@type": "Answer", text: f.svar } })),
 };
 ---
 
 <Layout
-  title="Krystallsyke (BPPV) – behandling"
+  title={d.seoTittel}
   image="/bilder/krystallsyke-hero.webp"
-  description="Svimmel når du snur deg i sengen? Kiropraktor Marie Hermansen i Fetsund undersøker og behandler krystallsyke (BPPV) med VNG-briller og reposisjoneringsmanøvre."
+  description={d.beskrivelse}
 >
   <script type="application/ld+json" set:html={JSON.stringify(faqLd)} slot="head" />
 
   <SideHode
-    tittel="Krystallsyke (BPPV)"
-    ingress="Svimmel når du snur deg i sengen eller reiser deg opp? Det kan være krystallsyke – en av de vanligste årsakene til svimmelhet. Symptomene kan være dramatiske, men tilstanden er som regel ufarlig og kan ofte behandles effektivt."
+    tittel={d.tittel}
+    ingress={fyllInn(d.ingress)}
     smuler={[{ navn: "Svimmelhet", lenke: "/svimmelhet/" }, { navn: "Krystallsyke" }]}
   >
     <div class="btn-row">
@@ -95,77 +56,20 @@ const faqLd = {
       height="703"
       loading="lazy"
     />
-    <div class="prose">
-      <h2>Svimmelhet og krystallsyke er mitt hovedfelt</h2>
-      <p>
-        Jeg er kiropraktor, autorisert i 2015, og har over ti års erfaring med svimmelhet og vestibulær rehabilitering.
-        Jeg har tatt kurs i krystallsyke, svimmelhet og vestibulær rehabilitering, og møter pasienter med krystallsyke
-        hver uke.
-      </p>
-      <p>
-        Jeg har også laget <a href="https://www.krystallsykehjelpen.no/">Krystallsykehjelpen.no</a>, der jeg skriver og
-        kvalitetssikrer fagstoffet om krystallsyke.
-      </p>
-      <p><a href="/om-marie-hermansen/">Les mer om meg og etterutdanningen min</a></p>
-    </div>
+    <div class="prose" set:html={md(d.kompetanse)} />
   </section>
 
   <section class="section section--white">
     <div class="wrap prose">
-      <h2>Hva er krystallsyke?</h2>
-      <p>
-        Inne i balanseorganet i øret ligger små kalkkrystaller. Ved krystallsyke løsner noen av dem og havner i en av
-        ørets bueganger. Når du beveger hodet, flytter krystallene seg og gir hjernen beskjed om at du snurrer, selv om
-        du ligger stille. Det er den vanligste årsaken til kortvarig, kraftig svimmelhet, og den er som regel ufarlig.
-      </p>
-
-      <h2>Kjenner du deg igjen?</h2>
-      <ul>
-        <li>Kraftige snurr når du snur deg i sengen, legger deg ned eller setter deg opp</li>
-        <li>Svimmel når du ser opp eller bøyer deg frem</li>
-        <li>Anfallene varer i sekunder, sjelden over ett minutt</li>
-        <li>Kvalme, og litt ustø etterpå</li>
-      </ul>
-      <p>
-        Hos eldre kan krystallsyke heller gi diffus og langvarig ustøhet. Les mer om
-        <a href="/krystallsyken-hos-de-eldre-vanligere-enn-mange-tror/">krystallsyke hos eldre</a>.
-      </p>
-
-      <h2>Slik undersøker jeg</h2>
-      <p>
-        Vi starter med en samtale om hvordan svimmelheten kjennes og hva som utløser den. Så legger jeg hodet ditt i
-        bestemte stillinger mens du har på deg VNG-briller. Brillene filmer øynene, så jeg ser selv små øyebevegelser.
-        De viser hvilket øre og hvilken buegang krystallene sitter i, og da kan jeg velge riktig behandling allerede
-        første gang. Mistenker jeg noe annet enn krystallsyke, henviser jeg deg videre.
-      </p>
+      <Fragment set:html={md(d.omKrystallsyke)} />
       <div class="btn-row">
         <a class="btn" href={site.bookingSvimmelhet}>Bestill svimmelhetsundersøkelse</a>
       </div>
 
-      <h2>Behandling</h2>
-      <p>
-        Behandlingen er rolige, kontrollerte bevegelser av hodet og kroppen (reposisjoneringsmanøvre) som fører
-        krystallene tilbake dit de ikke forstyrrer. Hvilken manøver jeg bruker, avhenger av hvilken buegang som er
-        rammet. Mange blir tydelig bedre etter én behandling, andre trenger et par. Det er vanlig å kjenne seg litt
-        ustø noen dager etterpå.
-      </p>
-      <div class="notis">
-        <strong>Vil du lese mer?</strong> På Krystallsykehjelpen forklarer jeg
-        <a href="https://www.krystallsykehjelpen.no/svimmelhet/krystallsyke/buegangene/">buegangene</a>,
-        <a href="https://www.krystallsykehjelpen.no/svimmelhet/krystallsyke/behandling/">behandling av krystallsyke</a> og
-        <a href="https://www.krystallsykehjelpen.no/ovelsesbibliotek/">øvelser du kan gjøre hjemme</a>. Gjør øvelser først når du vet hvilken
-        buegang det gjelder. Feil øvelse hjelper lite.
-      </div>
+      <Fragment set:html={md(d.behandling)} />
+      <div class="notis" set:html={mdKort(d.lesMer)} />
 
-      <h2>Når bør du oppsøke hjelp?</h2>
-      <p>
-        Få svimmelheten undersøkt hvis den er ny, du er usikker på årsaken, den ikke blir bedre, eller du har store
-        balanseproblemer. Ikke all svimmelhet er krystallsyke. <a href="/svimmelhet/">Les om andre årsaker</a>.
-      </p>
-      <p>
-        <strong>Ring 113</strong> ved svimmelhet sammen med dobbeltsyn, talevansker, nummenhet, kraftsvikt eller
-        plutselig, kraftig hodepine.
-      </p>
+      <Fragment set:html={md(d.narHjelp)} />
     </div>
   </section>
 
@@ -173,26 +77,16 @@ const faqLd = {
     <div class="prose">
       <h2>Vanlige spørsmål</h2>
       {
-        faq.map((f) => (
+        d.faq.map((f) => (
           <details class="faq">
-            <summary>{f.q}</summary>
-            <p>{f.a}</p>
+            <summary>{f.sporsmal}</summary>
+            <p>{f.svar}</p>
           </details>
         ))
       }
 
       <h2>Kilder</h2>
-      <ol class="kilder">
-        <li>
-          Bhattacharyya N, et al. <a href="https://journals.sagepub.com/doi/10.1177/0194599816689660">Clinical Practice Guideline: Benign Paroxysmal Positional Vertigo (Update)</a>. Otolaryngology–Head and Neck Surgery. 2017.
-        </li>
-        <li>
-          Koshi EJ, Sutton AE. <a href="https://www.ncbi.nlm.nih.gov/books/NBK470308/">Benign Paroxysmal Positional Vertigo</a>. StatPearls.
-        </li>
-        <li>
-          von Brevern M, et al. Benign Paroxysmal Positional Vertigo: Diagnostic Criteria. Journal of Vestibular Research. 2015.
-        </li>
-      </ol>
+      <div class="kilder" set:html={md(d.kilder)} />
       <p class="muted liten">
         Informasjonen er generell pasientinformasjon og erstatter ikke individuell vurdering hos autorisert
         helsepersonell.
@@ -200,7 +94,7 @@ const faqLd = {
     </div>
   </section>
 
-  <BookingCTA tittel="Mistenker du krystallsyke?" tekst="Tidlig undersøkelse gir ofte raskere bedring. Bestill en svimmelhetsundersøkelse, så finner vi ut hva som skjer." />
+  <BookingCTA tittel={d.bestillTittel} tekst={d.bestillTekst} />
 </Layout>
 
 <style>
