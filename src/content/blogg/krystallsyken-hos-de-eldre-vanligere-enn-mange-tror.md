@@ -6,7 +6,7 @@ kortFortalt:
   - "Krystallsyke (BPPV) er en av de vanligste årsakene til svimmelhet hos eldre."
   - "Hos eldre gir den ofte diffus og langvarig ustøhet i stedet for korte snurr, og blir lett oversett."
   - "Eldre har flere risikofaktorer: aldring av balanseorganet, benskjørhet, lavt D-vitamin og kronisk sykdom."
-  - "Riktig behandling gir som regel god bedring og mindre risiko for fall."
+  - "Krystallsyke kan som regel behandles, men eldre trenger oftere flere behandlinger."
 date: 2025-11-25
 tema: svimmelhet
 image: "/bilder/blogg/generated-image.webp"
@@ -14,7 +14,9 @@ forfatter: "Marie Hermansen"
 ---
 Krystallsyke er en av de vanligste årsakene til svimmelhet hos eldre. Likevel er det ofte noe av det siste man tenker på. Hos eldre ser krystallsyken nemlig sjelden ut som i læreboka. I stedet for korte, kraftige snurr når man snur seg i senga, blir mange bare litt ustø, litt usikre på beina, over lang tid.
 
-Det er synd, for krystallsyke er en helt konkret tilstand i det indre øret, og den kan som regel behandles trygt og effektivt.
+Det er synd, for [krystallsyke](https://krystallsykehjelpen.no/svimmelhet/krystallsyke/) er en konkret tilstand i det indre øret, og den kan som regel behandles.
+
+Svimmelhet og ustøhet hos eldre kan ha mange årsaker. De vanligste, og når du bør kontakte lege, har jeg skrevet om i [svimmelhet hos eldre](/svimmelhet-hos-eldre-vanlige-arsaker-enkle-rad-og-nar-du-bor-kontakte-lege/). Her handler det bare om krystallsyke.
 
 <figure><img src="/bilder/blogg/Bilde-960x720.webp" alt="Eldre kvinne som holder seg til hodet" width="960" height="720" loading="lazy"><figcaption>Hos eldre gir krystallsyke ofte en diffus ustøhet i stedet for korte snurr. (Illustrasjonen er laget med KI.)</figcaption></figure>
 
@@ -42,7 +44,7 @@ Yngre får som regel korte, kraftige anfall når de beveger hodet på bestemte m
 
 ## «Er ikke det noe alternativt?»
 
-Det spørsmålet får jeg av og til. Har man gått lenge med svimmelhet som ingen har funnet forklaringen på, er det ikke rart at en ny diagnose møtes med skepsis. Men krystallsyke er godt kjent i medisinen, og behandlingen med reposisjoneringsmanøvrer er både [effektiv](https://pubmed.ncbi.nlm.nih.gov/25082244/) og [godt dokumentert](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2023.1328896/full). Med VNG-briller kan jeg også vise deg øyebevegelsene på skjermen, så du ser selv hva som skjer.
+Det spørsmålet får jeg av og til, særlig fra dem som har vært svimle lenge uten å få en forklaring. Krystallsyke er godt kjent i medisinen, og behandlingen med reposisjoneringsmanøvrer er [godt dokumentert](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2023.1328896/full). Med VNG-briller kan jeg vise deg øyebevegelsene på skjermen, så du ser selv hva som skjer.
 
 <div class="boks boks--bestill">
 <img src="/bilder/marie-portrett.webp" alt="" width="72" height="72" loading="lazy">
@@ -55,8 +57,8 @@ Det spørsmålet får jeg av og til. Har man gått lenge med svimmelhet som inge
 
 ## Slik behandler jeg krystallsyke hos eldre
 
-Behandlingen er den samme som hos yngre: rolige manøvrer som flytter krystallene tilbake dit de hører hjemme. Den virker godt i alle aldre, men hos eldre trenger man oftere flere behandlinger, og tilbakefall er vanligere.
+Behandlingen er den samme som hos yngre: rolige manøvrer som flytter krystallene tilbake dit de hører hjemme. Hos eldre trenger man oftere flere behandlinger, og tilbakefall er vanligere. Mer om behandling og tilbakefall finner du på [krystallsykehjelpen.no](https://krystallsykehjelpen.no/svimmelhet/krystallsyke/behandling/), og om langvarig svimmelhet i omtalen av en [norsk studie om kronisk svimmelhet](https://krystallsykehjelpen.no/blogg/kronisk-svimmelhet-norsk-studie/).
 
-Det har flere forklaringer. Har plagene vart lenge, tar det gjerne litt lengre tid å bli kvitt dem. En stiv nakke kan gjøre det vanskelig å komme i de stillingene manøvrene krever, så jeg tilpasser dem til det kroppen tåler. Aldersforandringer i balanseorganet spiller også inn. Derfor trenger noen et par oppfølgingstimer, og balanseøvelser kan gjøre deg tryggere på beina.
+En stiv nakke kan gjøre det vanskelig å komme i de stillingene manøvrene krever, så jeg tilpasser manøvrene til det kroppen tåler. Noen trenger et par oppfølgingstimer, og balanseøvelser kan gjøre deg tryggere på beina.
 
 Målet er ikke bare å bli kvitt svimmelheten, men at du igjen tør å bevege deg som før.
