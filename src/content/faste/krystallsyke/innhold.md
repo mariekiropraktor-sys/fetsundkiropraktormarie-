@@ -11,7 +11,7 @@ kompetanse: |-
   Jeg har også laget [Krystallsykehjelpen.no](https://www.krystallsykehjelpen.no/), der jeg skriver og kvalitetssikrer fagstoffet om krystallsyke.
 
   [Les mer om meg og kompetansen min](/om-marie-hermansen/)
-omKrystallsyke: |
+omKrystallsyke: |-
   ## Hva er krystallsyke?
 
   Inne i balanseorganet i øret ligger små kalkkrystaller. Ved krystallsyke løsner noen av dem og havner i en av ørets bueganger. Når du beveger hodet, flytter krystallene seg og gir hjernen beskjed om at du snurrer, selv om du ligger stille. Det er den vanligste årsaken til kortvarig, kraftig svimmelhet, og den er som regel ufarlig.
@@ -27,13 +27,12 @@ omKrystallsyke: |
 
   ## Slik undersøker jeg
 
-  Vi starter med en samtale om hvordan svimmelheten kjennes og hva som utløser den. Så legger jeg hodet ditt i bestemte stillinger mens du har på deg VNG-briller. Brillene filmer øynene, så jeg ser selv små øyebevegelser. De viser hvilket øre og hvilken buegang krystallene sitter i, og da kan jeg velge riktig behandling allerede første gang. Mistenker jeg noe annet enn krystallsyke, henviser jeg deg videre.
-behandling: |
+  Vi starter med en samtale om hvordan svimmelheten kjennes og hva som utløser den. Så legger jeg hodet ditt i bestemte stillinger mens du har på deg VNG-briller. Brillene filmer øynene, så jeg ser selv små øyebevegelser. De viser hvilket øre og hvilken buegang krystallene sitter i, og da kan jeg ofte velge riktig behandling allerede første gang. Mistenker jeg noe annet enn krystallsyke, henviser jeg deg videre.
+behandling: |-
   ## Behandling
 
-  Behandlingen er rolige, kontrollerte bevegelser av hodet og kroppen (reposisjoneringsmanøvre) som fører krystallene tilbake dit de ikke forstyrrer. Hvilken manøver jeg bruker, avhenger av hvilken buegang som er rammet. Mange blir tydelig bedre etter én behandling, andre trenger et par. Det er vanlig å kjenne seg litt ustø noen dager etterpå.
-lesMer: |
-  **Vil du lese mer?** På Krystallsykehjelpen forklarer jeg [buegangene](https://www.krystallsykehjelpen.no/svimmelhet/krystallsyke/buegangene/), [behandling av krystallsyke](https://www.krystallsykehjelpen.no/svimmelhet/krystallsyke/behandling/) og [øvelser du kan gjøre hjemme](https://www.krystallsykehjelpen.no/ovelsesbibliotek/). Gjør øvelser først når du vet hvilken buegang det gjelder. Feil øvelse hjelper lite.
+  Behandlingen er rolige, kontrollerte bevegelser av hodet og kroppen (reposisjoneringsmanøvre) som fører krystallene tilbake dit de ikke forstyrrer. Hvilken manøver jeg bruker, avhenger av hvilken buegang som er rammet. Mange blir tydelig bedre etter én behandling, andre trenger flere behandlinger. Det er vanlig å kjenne seg litt ustø noen dager etterpå.
+lesMer: "**Vil du lese mer?** På Krystallsykehjelpen forklarer jeg [buegangene](https://www.krystallsykehjelpen.no/svimmelhet/krystallsyke/buegangene/), [behandling av krystallsyke](https://www.krystallsykehjelpen.no/svimmelhet/krystallsyke/behandling/) og [øvelser du kan gjøre hjemme](https://www.krystallsykehjelpen.no/ovelsesbibliotek/). Gjør øvelser først når du vet hvilken buegang det gjelder. Feil øvelse hjelper lite og kan i enkelte tilfeller gjøre symptomene verre."
 narHjelp: |
   ## Når bør du oppsøke hjelp?
 
