@@ -1,0 +1,43 @@
+---
+// Anonym telling for Kommandosentralen: hvor mange som åpner /bestill-time/,
+// og hvor mange som trykker videre til timebestillingen (Pasientsky).
+// Sender bare hvilken side og hvilken timetype, aldri informasjonskapsler, ID-er eller personopplysninger.
+// Virker uavhengig av samtykkebanneret, fordi ingenting lagres om den besøkende.
+import { site } from "../data/site";
+
+const typer = {
+  forstegang: new URL(site.booking).searchParams.get("timeslotType"),
+  svimmelhet: new URL(site.bookingSvimmelhet).searchParams.get("timeslotType"),
+  oppfolging: new URL(site.bookingOppfolging).searchParams.get("timeslotType"),
+};
+---
+
+<script is:inline define:vars={{ typer }}>
+  (function () {
+    var MAL = "https://panel.fetsundkiropraktormarie.no/api/telling";
+    if (location.hostname.indexOf("fetsundkiropraktormarie.no") === -1) return; // ikke på testversjoner
+    function send(data) {
+      try {
+        var tekst = JSON.stringify(data);
+        if (navigator.sendBeacon) navigator.sendBeacon(MAL, new Blob([tekst], { type: "text/plain" }));
+        else fetch(MAL, { method: "POST", body: tekst, keepalive: true, mode: "no-cors" });
+      } catch (e) {}
+    }
+    var paaBestillingssiden = /^\/bestill-time\/?$/.test(location.pathname);
+    if (paaBestillingssiden) send({ h: "visning", s: "bestill-time" });
+
+    document.addEventListener("click", function (e) {
+      var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+      if (!a) return;
+      var href = a.getAttribute("href") || "";
+      var valg = null;
+      if (/^\/bestill\/?(?:[?#]|$)/.test(href)) valg = "forstegang";
+      else if (/^\/bestill-svimmelhet\/?(?:[?#]|$)/.test(href)) valg = "svimmelhet";
+      else if (href.indexOf("pasientsky.no") !== -1) {
+        valg = "kalender";
+        for (var k in typer) if (typer[k] && href.indexOf(typer[k]) !== -1) valg = k;
+      }
+      if (valg) send({ h: "klikk", s: paaBestillingssiden ? "bestill-time" : "annen", v: valg });
+    }, true);
+  })();
+</script>

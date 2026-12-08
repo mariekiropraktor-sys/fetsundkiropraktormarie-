@@ -119,3 +119,6 @@ Fra designlerretet «Valgt retning» (kombinasjon av forslag A og B).
 - `/bestill-time/` er en ekte side (ikke videresending) med tre valg: førstegangstime, svimmelhetsundersøkelse og oppfølging.
 - Brukes som «Bestill time»-nettstedslink i Google Ads, fordi Google vil ha knapper til samme nettsted som annonsen.
 - Prisene hentes med `pris()` fra site.ts. Klikkene telles som «Bestillingsklikk Marie».
+
+## Anonym telling av bestillinger (besluttet 8. des. 2026)
+- `components/BestillingsTelling.astro` (i Layout) sender til Kommandosentralen (`/api/telling`) når /bestill-time/ åpnes og når en bestillingslenke trykkes (timetype fra timeslotType). Ingen cookies eller ID-er, derfor uavhengig av samtykkebanneret. Nevnt på personvernsiden.
