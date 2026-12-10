@@ -1,7 +1,7 @@
 ---
 tittel: "Vestibulær migrene"
-seoTittel: "Vestibulær migrene – svimmel av migrene"
-beskrivelse: "Vestibulær migrene gir episoder med svimmelhet, gynging og ustøhet – med eller uten hodepine. Les om symptomer, diagnose og behandling hos kiropraktor Marie Hermansen i Fetsund."
+seoTittel: "Vestibulær migrene: symptomer og hva du kan gjøre"
+beskrivelse: "Vestibulær migrene gir svimmelhet, med eller uten hodepine. Les om vanlige symptomer, hvordan det skilles fra andre årsaker og når du bør bestille time."
 kortFortalt:
   - "Vestibulær migrene gir episoder med svimmelhet fra minutter til dager, med eller uten hodepine."
   - "Den forveksles ofte med krystallsyke, men varer lenger og utløses ikke bare av hodebevegelser."
