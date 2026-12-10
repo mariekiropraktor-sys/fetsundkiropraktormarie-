@@ -1,7 +1,7 @@
 ---
 title: "Hodepine bak øyet – hva kan det skyldes, og hva kan du gjøre?"
-seoTittel: "Hodepine bak øyet og i tinningen – årsaker og råd"
-description: "Har du hodepine bak øynene? Ofte kommer den fra øvre del av nakken, kjeven eller stramme muskler. Les om årsaker, egenråd og når du bør søke hjelp."
+seoTittel: "Hodepine bak øyet og tinning: årsaker og hva du kan gjøre"
+description: "Trykk eller smerte bak øyet og i tinningen kan ha flere årsaker. Les om vanlige tegn, enkle råd og når du bør kontakte lege eller bestille time."
 kortFortalt:
   - "Hodepine bak øynene kommer ofte fra øvre del av nakken, kjeven og stramme muskler som trapezius."
   - "Ømme punkter (triggerpunkter) i nakke- og kjevemusklene kan sende smerte frem til øyet."
