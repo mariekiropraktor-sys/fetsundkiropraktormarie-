@@ -52,7 +52,10 @@ vercel.json             # 301-videresendinger fra gamle WordPress-adresser
 Fra designlerretet «Valgt retning» (kombinasjon av forslag A og B).
 - Farger: `--ink` #101923, `--bg` #eef2f7, `--teal` #0b6e81 (knapper/lenker),
   `--teal-bright` #18bad3 (logoens turkis, kun på mørk bakgrunn)
-- Fonter: Fraunces (overskrifter), Outfit (brødtekst)
+- Fonter: Inter Tight (overskrifter, halvfet, stram bokstavavstand) og Outfit (brødtekst). Fraunces er byttet ut (15. des. 2026) for et mer moderne uttrykk.
+  CSS-variabelen heter fortsatt `--serif` for å slippe å endre alle filer.
+- Små etiketter (`.eyebrow`) er vanlig skrift, ikke STORE BOKSTAVER. Hjørner: kort 14px, bilder 16px.
+- Varm sandfarge `--sand` (#f3eadc) brukes på «Slik foregår en time» på forsiden, så siden ikke blir for kald.
 - Bilder i `public/bilder/`
 
 ## Viktige arbeidsvaner
@@ -76,7 +79,7 @@ Fra designlerretet «Valgt retning» (kombinasjon av forslag A og B).
 - Kurs på Om Marie-siden er lagt inn (4. okt. 2026). Mangler eksakt år for Neuroseminars og Klinikk for Alle (står «ca. 2018–2019").
 
 ## Personvern (besluttet 4. okt. 2026)
-- Ingen Google Fonts-lenker: skriftene kommer fra @fontsource-variable (Fraunces, Outfit).
+- Ingen Google Fonts-lenker: skriftene kommer fra @fontsource-variable (Inter Tight, Outfit).
 - Google Maps kun via `Kart.astro` (lastes ved klikk). YouTube kun via youtube-nocookie.com.
 - Bloggbilder ligger i `public/bilder/blogg/`. Ikke lenk til bilder på andre nettsider.
 

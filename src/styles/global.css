@@ -1,4 +1,4 @@
-/* Farger og skrift fra designet «Valgt retning» (turkis fra logoen) */
+/* Farger fra designet «Valgt retning» (turkis fra logoen). Overskrifter i Inter Tight (des. 2026) */
 :root {
   --ink: #101923;
   --muted: #475569;
@@ -11,11 +11,14 @@
   --teal-soft: #baeff7;
   --teal-line: #4fa3b3;
   --star: #b7791f;
+  /* Varm sandfarge til enkelte flater, så siden ikke blir for kald (des. 2026) */
+  --sand: #f3eadc;
 
-  --serif: "Fraunces Variable", Georgia, serif;
+  /* Heter fortsatt --serif for å slippe å endre alle filer, men er nå en stram, moderne sans-serif */
+  --serif: "Inter Tight Variable", system-ui, sans-serif;
   --sans: "Outfit Variable", system-ui, sans-serif;
 
-  --radius: 20px;
+  --radius: 14px;
   --max: 1200px;
   --gutter: clamp(20px, 4vw, 40px);
   /* Størrelsen på det lille, runde bildet av Marie – likt på alle sider */
@@ -59,9 +62,11 @@ h1,
 h2,
 h3 {
   font-family: var(--serif);
-  font-weight: 400;
-  line-height: 1.12;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
   margin: 0;
+  text-wrap: balance;
 }
 
 p {
@@ -114,10 +119,8 @@ p {
   align-items: center;
 }
 .eyebrow {
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   color: var(--teal);
 }
 .lead {
@@ -278,7 +281,7 @@ p {
 /* ---------- Bilder ---------- */
 .photo {
   width: 100%;
-  border-radius: 24px;
+  border-radius: 16px;
   object-fit: cover;
 }
 
