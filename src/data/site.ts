@@ -107,7 +107,18 @@ export const svimmelhetstyper = [
 ];
 
 // Priser i to grupper: vanlige muskel- og leddplager, og svimmelhet (egne priser)
-export const priser = [
+// Prisene byttes automatisk 1. januar 2027: sidene bygges på nytt den natten (planlagt oppgave),
+// og da plukkes de nye prisene opp. Etter nyttår kan de gamle prisene slettes.
+// bestill: "forstegang" | "oppfolging" | "svimmelhet" | "kalender" = knapp til Maries kalender,
+// "ring" = «Ring for time», "info" = bare til informasjon (ingen knapp).
+export const nyePriserFra = new Date("2027-01-01T00:00:00+01:00");
+const nyePriser = new Date() >= nyePriserFra;
+
+type Time = { navn: string; pris: string; tekst: string; bestill: string };
+type Prisgruppe = { gruppe: string; intro: string; timer: Time[] };
+
+// Priser til og med 31. desember 2026
+const priserGamle: Prisgruppe[] = [
   {
     gruppe: "Muskel- og leddplager",
     intro: "Nakke, rygg, hodepine, kjeve, skulder, hofte og andre muskel- og leddplager.",
@@ -128,6 +139,31 @@ export const priser = [
   },
 ];
 
+// Priser fra 1. januar 2027 (beskjed fra Marie 23. des. 2026). Samme priser som på klinikksiden.
+const priserNye: Prisgruppe[] = [
+  {
+    gruppe: "Muskel- og leddplager",
+    intro: "Nakke, rygg, hodepine, kjeve, skulder, hofte og andre muskel- og leddplager.",
+    timer: [
+      { navn: "Førstegangskonsultasjon", bestill: "forstegang", pris: "960 kr", tekst: "For deg som er ny pasient og aldri har vært hos oss før." },
+      { navn: "Utvidet konsultasjon", bestill: "kalender", pris: "fra 910 kr", tekst: "For deg som har vært hos oss før og trenger en grundigere gjennomgang eller mer tid." },
+      { navn: "Oppfølgende behandling", bestill: "oppfolging", pris: "fra 600 kr", tekst: "Har du vært hos oss de siste 12 månedene med lignende plager. Vanlig oppfølgingstime uten nåler eller andre tillegg." },
+      { navn: "Oppfølgende behandling med nåler eller annet", bestill: "info", pris: "650 kr", tekst: "Når timen også inkluderer nålebehandling, kinesiotape eller lignende. Avtales på timen." },
+    ],
+  },
+  {
+    gruppe: "Svimmelhet",
+    intro: "Svimmelhet har egne priser, fordi undersøkelsen og behandlingen tar mer tid og inkluderer VNG-briller.",
+    timer: [
+      { navn: "Svimmelhetsundersøkelse", bestill: "svimmelhet", pris: "1 160 kr", tekst: "Grundig undersøkelse ved svimmelhet, ustøhet eller balanseplager, med VNG-briller og en plan for videre behandling." },
+      { navn: "Oppfølgende behandling – svimmelhet", bestill: "kalender", pris: "650 kr", tekst: "Oppfølging etter svimmelhetsundersøkelse. 20 minutter." },
+      { navn: "Utvidet konsultasjon – svimmelhet", bestill: "kalender", pris: "960 kr", tekst: "Når svimmelheten trenger ekstra tid." },
+    ],
+  },
+];
+
+export const priser = nyePriser ? priserNye : priserGamle;
+
 // Hent prisen for en timetype fra listen over, så den bare står ett sted.
 // Eksempel: pris("Svimmelhetsundersøkelse") -> "1 100 kr"
 export function pris(navn: string): string {
@@ -136,7 +172,8 @@ export function pris(navn: string): string {
   return time.pris;
 }
 
-export const tilleggspris = { tekst: "Nålebehandling og kinesiotape", pris: "45 kr" };
+// Fra 2027 er nåler og tape med i prisen for oppfølging med nåler (650 kr), så tillegget vises ikke lenger.
+export const tilleggspris: { tekst: string; pris: string } | null = nyePriser ? null : { tekst: "Nålebehandling og kinesiotape", pris: "45 kr" };
 
 export const navigasjon = [
   { navn: "Svimmelhet", lenke: "/svimmelhet/" },

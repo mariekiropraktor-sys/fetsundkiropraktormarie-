@@ -25,7 +25,7 @@ const valg = [
   {
     tittel: "Vært hos meg før",
     tekst: "Oppfølgende behandling for deg som har vært hos meg de siste 12 månedene.",
-    pris: `fra ${pris("Oppfølgende behandling")}`,
+    pris: pris("Oppfølgende behandling").startsWith("fra") ? pris("Oppfølgende behandling") : `fra ${pris("Oppfølgende behandling")}`,
     lenke: site.bookingOppfolging,
     knapp: "Bestill oppfølging",
   },
