@@ -146,7 +146,7 @@ const priserNye: Prisgruppe[] = [
     intro: "Nakke, rygg, hodepine, kjeve, skulder, hofte og andre muskel- og leddplager.",
     timer: [
       { navn: "Førstegangskonsultasjon", bestill: "forstegang", pris: "960 kr", tekst: "For deg som er ny pasient og aldri har vært hos oss før." },
-      { navn: "Utvidet konsultasjon", bestill: "kalender", pris: "fra 910 kr", tekst: "For deg som har vært hos oss før og trenger en grundigere gjennomgang eller mer tid." },
+      { navn: "Utvidet konsultasjon", bestill: "kalender", pris: "fra 910 kr", tekst: "For eksisterende pasienter som trenger en grundigere gjennomgang eller mer tid." },
       { navn: "Oppfølgende behandling", bestill: "oppfolging", pris: "fra 600 kr", tekst: "Har du vært hos oss de siste 12 månedene med lignende plager. Vanlig oppfølgingstime uten nåler eller andre tillegg." },
       { navn: "Oppfølgende behandling med nåler eller annet", bestill: "info", pris: "650 kr", tekst: "Når timen også inkluderer nålebehandling, kinesiotape eller lignende. Avtales på timen." },
     ],
@@ -157,7 +157,7 @@ const priserNye: Prisgruppe[] = [
     timer: [
       { navn: "Svimmelhetsundersøkelse", bestill: "svimmelhet", pris: "1 160 kr", tekst: "Grundig undersøkelse ved svimmelhet, ustøhet eller balanseplager, med VNG-briller og en plan for videre behandling." },
       { navn: "Oppfølgende behandling – svimmelhet", bestill: "kalender", pris: "650 kr", tekst: "Oppfølging etter svimmelhetsundersøkelse. 20 minutter." },
-      { navn: "Utvidet konsultasjon – svimmelhet", bestill: "kalender", pris: "960 kr", tekst: "Når svimmelheten trenger ekstra tid." },
+      { navn: "Utvidet konsultasjon – svimmelhet", bestill: "kalender", pris: "960 kr", tekst: "For eksisterende pasienter når svimmelheten trenger ekstra tid." },
     ],
   },
 ];
