@@ -44,6 +44,26 @@ const svimmelhet = defineCollection({
   }),
 });
 
+// Diagnosesider om skulder: src/content/skulder/<adresse>.md → /skuldersmerter/<adresse>/
+const skulder = defineCollection({
+  loader: glob({ pattern: "*.md", base: "./src/content/skulder" }),
+  schema: z.object({
+    tittel: z.string(), // overskriften på siden
+    seoTittel: z.string(), // tittelen Google viser
+    beskrivelse: z.string(), // teksten Google viser under tittelen
+    ingress: z.string(), // første avsnitt øverst på siden
+    kortTekst: z.string(), // kort tekst på kortet under «Andre skulderplager»
+    rekkefolge: z.number().default(10),
+    bilde: z.string().optional(),
+    bildeTekst: z.string().optional(),
+    kortFortalt: z.array(z.string()).default([]), // 3–4 punkter øverst på siden
+    kjennetegn: z.array(z.string()).default([]), // «Kjenner du deg igjen?»-listen
+    faq: z.array(z.object({ sporsmal: z.string(), svar: z.string() })).default([]),
+    kilder: z.array(z.object({ tekst: z.string(), lenke: z.string().optional() })).default([]),
+    oppdatert: z.coerce.date(),
+  }),
+});
+
 // Sider om behandlingsmetoder som ikke finnes på klinikksiden:
 // src/content/behandlingsmetode/<adresse>.md → /behandlingsmetode/<adresse>/
 const behandlingsmetode = defineCollection({
@@ -150,4 +170,4 @@ const sideOmMarie = defineCollection({
   }),
 });
 
-export const collections = { blogg, svimmelhet, behandlingsmetode, fagomrade, sideKrystallsyke, sideSvimmelhet, sideOmMarie };
+export const collections = { blogg, svimmelhet, skulder, behandlingsmetode, fagomrade, sideKrystallsyke, sideSvimmelhet, sideOmMarie };

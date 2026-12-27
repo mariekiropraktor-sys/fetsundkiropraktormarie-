@@ -72,6 +72,7 @@ Fra designlerretet «Valgt retning» (kombinasjon av forslag A og B).
 
 ## Skulder (27. des. 2026)
 - Egen side /skuldersmerter/ (src/content/fagomrade/skuldersmerter.md) med Maries tre videoer. Forsidekortet Skulder og de gamle skulderadressene på dette domenet går hit.
+- Diagnosesider: src/content/skulder/<navn>.md → /skuldersmerter/<navn>/ (mal: src/pages/skuldersmerter/[side].astro). Kortet «Stiv brystrygg» går til /stiv-i-brystryggen/.
 - Skulder er ikke merket «Interessefelt». Skulderinnlegg som er utkast vises på siden først når de publiseres.
 
 ## Gjenstår
