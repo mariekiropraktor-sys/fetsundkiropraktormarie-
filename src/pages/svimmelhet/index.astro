@@ -12,8 +12,8 @@ import { md, mdKort, fyllInn } from "../../lib/md";
 const side = await getEntry("sideSvimmelhet", "innhold");
 if (!side) throw new Error("Fant ikke src/content/faste/svimmelhet/innhold.md");
 const d = side.data;
-const heroBilde = "/bilder/fagartikler/svimmelhet.webp";
-const heroBildeAlt = "Mann som støtter seg til en kjøkkenbenk.";
+const heroBilde = "/bilder/fagartikler/svimmelhet-ustot.webp";
+const heroBildeAlt = "Mann som støtter seg til en kjøkkenbenk og holder hånden mot tinningen, med uskarpe omgivelser.";
 
 const innlegg = (await getCollection("blogg", (p) => p.data.tema === "svimmelhet" && !p.data.utkast)).sort(
   (a, b) => b.data.date.valueOf() - a.data.date.valueOf(),
