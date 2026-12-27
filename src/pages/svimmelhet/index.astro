@@ -12,6 +12,8 @@ import { md, mdKort, fyllInn } from "../../lib/md";
 const side = await getEntry("sideSvimmelhet", "innhold");
 if (!side) throw new Error("Fant ikke src/content/faste/svimmelhet/innhold.md");
 const d = side.data;
+const heroBilde = "/bilder/fagartikler/svimmelhet.webp";
+const heroBildeAlt = "Mann som støtter seg til en kjøkkenbenk.";
 
 const innlegg = (await getCollection("blogg", (p) => p.data.tema === "svimmelhet" && !p.data.utkast)).sort(
   (a, b) => b.data.date.valueOf() - a.data.date.valueOf(),
@@ -27,11 +29,17 @@ const faqLd = {
 <Layout
   title={d.seoTittel}
   description={d.beskrivelse}
+  image={heroBilde}
+  imageAlt={heroBildeAlt}
 >
   <script type="application/ld+json" set:html={JSON.stringify(faqLd)} slot="head" />
   <SideHode
     tittel={d.tittel}
     ingress={fyllInn(d.ingress)}
+    heroBilde={heroBilde}
+    heroBildeAlt={heroBildeAlt}
+    heroBildeTekst="Svimmelhet kan oppleves som snurring, gynging eller ustøhet. Det er viktig å finne årsaken."
+    heroBildeKilde="KI-generert illustrasjonsfoto."
     smuler={[{ navn: "Svimmelhet" }]}
   >
     <div class="btn-row">

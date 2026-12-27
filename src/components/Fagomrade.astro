@@ -17,7 +17,7 @@ const { id } = Astro.props;
 const side = await getEntry("fagomrade", id);
 if (!side) throw new Error(`Fant ikke fagområdet «${id}» i src/content/fagomrade/`);
 const d = side.data;
-const heroBilde = id === "skuldersmerter" || id === "hodepine" ? d.bilde : undefined;
+const heroBilde = d.bilde;
 const { Content } = await render(side);
 
 const alle = await getCollection("blogg", (p) => !p.data.utkast);

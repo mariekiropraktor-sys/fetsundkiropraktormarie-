@@ -15,7 +15,7 @@ export async function getStaticPaths() {
 
 const { side } = Astro.props;
 const d = side.data;
-const heroBilde = side.id === "pppd" ? d.bilde : undefined;
+const heroBilde = d.bilde;
 const { Content } = await render(side);
 
 // «Andre typer svimmelhet»: de andre fagsidene + krystallsyke

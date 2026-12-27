@@ -3,8 +3,10 @@ tittel: "Kjevesmerter"
 seoTittel: "Kjevesmerter og klikking – kiropraktor Marie Hermansen"
 beskrivelse: "Vondt i kjeven, klikking, låsing eller tanngnissing? Kiropraktor Marie Hermansen i Fetsund undersøker og behandler kjeven, og ser den i sammenheng med nakke og hodepine."
 ingress: "Vondt når du tygger, klikking når du gaper, eller en kjeve som er stram når du våkner? Kjeveplager er vanlige, og henger ofte sammen med nakken, stress og tanngnissing. Jeg undersøker kjeven og nakken samtidig, og gir deg behandling og øvelser som løser opp."
-bilde: "/bilder/blogg/kjeveledd-og-ore.webp"
-bildeTekst: "Kjeveleddet ligger rett foran øregangen, og tyggemuskelen dekker kinnet. Forenklet illustrasjon laget med KI."
+bilde: "/bilder/fagartikler/kjevesmerter.webp"
+bildeAlt: "Kvinne som berører kjeven med fingrene."
+bildeTekst: "Vondt i kjeven når du tygger eller gaper?"
+bildeKilde: "KI-generert illustrasjonsfoto."
 kortFortalt:
   - "De fleste kjevesmerter kommer fra tyggemusklene eller kjeveleddet, og er ikke farlige."
   - "Kjeven henger tett sammen med nakken, og kan gi hodepine, øresmerter og svimmelhet."
@@ -66,6 +68,8 @@ oppdatert: 2026-11-17
 Kjeven er et av leddene vi bruker mest. Vi snakker, tygger, svelger og gjesper hele dagen. Når tyggemusklene er overbelastet, eller leddet ikke beveger seg som det skal, kan det gi smerter, klikking og stivhet.
 
 De vanligste årsakene er at vi biter tennene sammen eller gnisser tenner, ofte uten å merke det. Stress, dårlig søvn og en stiv nakke spiller ofte inn. Noen ganger starter plagene etter en tannbehandling der munnen har vært åpen lenge, eller etter et slag mot kjeven.
+
+<figure><img src="/bilder/blogg/kjeveledd-og-ore.webp" alt="Forenklet anatomisk illustrasjon av kjeveleddet foran øret og tyggemuskelen i kinnet" width="1200" height="900" loading="lazy"><figcaption>Kjeveleddet ligger rett foran øregangen, og tyggemuskelen dekker kinnet. Forenklet illustrasjon laget med KI.</figcaption></figure>
 
 ## Kjeven og nakken henger sammen
 

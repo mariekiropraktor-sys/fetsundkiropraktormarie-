@@ -11,7 +11,9 @@ ingress: "Våknet du en morgen og hele rommet snurret, og det ga seg ikke? Vesti
 kortTekst: "Betennelse i balansenerven. Kommer brått med kraftig svimmelhet og kvalme i timer eller dager, og kan etterlate ustøhet."
 rekkefolge: 3.5
 bilde: "/bilder/vestibularisnevritt-hero.webp"
-bildeTekst: "Ustø i ukene etter en vestibularisnevritt? Det er vanlig, og balansetrening hjelper. Bildet er laget med KI."
+bildeAlt: "Kvinne som støtter seg til en vegg med én hånd og holder den andre mot hodet."
+bildeTekst: "Etter en vestibularisnevritt kan ustøheten vare i flere uker."
+bildeKilde: "KI-generert illustrasjonsfoto."
 kjennetegn:
   - "Svimmelheten kom brått og var der hele tiden, også når du lå stille"
   - "Kvalme eller oppkast de første dagene"
