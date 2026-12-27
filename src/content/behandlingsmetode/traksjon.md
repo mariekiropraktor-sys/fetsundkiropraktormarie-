@@ -5,6 +5,8 @@ beskrivelse: "Traksjon er et rolig, kontrollert drag i nakken eller ryggen. Kiro
 ingress: "Traksjon er et rolig og kontrollert drag i nakken eller ryggen. Målet er å gi leddene litt mer plass, roe ned muskler som holder igjen, og lette trykket på irriterte nerver."
 kortTekst: "Et rolig drag i nakke eller rygg som gir leddene plass og lindrer trykk på irriterte nerver."
 rekkefolge: 1
+bilde: "/bilder/fagartikler/traksjon.webp"
+bildeTekst: "Behandler som støtter hodet og nakken ved manuell traksjon. Illustrasjonsfoto laget med KI."
 kortFortalt:
   - "Traksjon er et skånsomt drag i nakke eller korsrygg, gjort med hendene."
   - "Den kjennes som regel behagelig og passer også når kraftigere leddbehandling ikke er aktuelt."

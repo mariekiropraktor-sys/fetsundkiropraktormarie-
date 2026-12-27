@@ -75,6 +75,8 @@ const behandlingsmetode = defineCollection({
     ingress: z.string(), // første avsnitt øverst på siden
     kortTekst: z.string(), // kort tekst på kortene under «Andre metoder»
     rekkefolge: z.number().default(10),
+    bilde: z.string().optional(),
+    bildeTekst: z.string().optional(),
     kortFortalt: z.array(z.string()).default([]), // 3–4 punkter øverst på siden
     brukesVed: z.array(z.string()).default([]), // «Brukes ofte ved»-listen i toppen
     faq: z.array(z.object({ sporsmal: z.string(), svar: z.string() })).default([]),
