@@ -1,12 +1,12 @@
 ---
 seoTittel: "Om Marie Hermansen – kiropraktor i Fetsund"
 beskrivelse: "Marie Hermansen er kiropraktor og gründer av Fetsund Kiropraktorsenter, med særlig kompetanse på svimmelhet, krystallsyke og nakkeplager."
-tittel: "Hei, jeg er Marie"
-ingress: "Jeg er kiropraktor, og eier og gründer av {klinikk}. Jeg hjelper deg med alt fra vond nakke og hodepine til svimmelhet – feltet jeg har fordypet meg mest i."
-hvemErJeg: |
+tittel: "Hei, jeg heter Marie "
+ingress: "Jeg er kiropraktor, og eier og gründer av Fetsund kiropraktorsenter. Jeg hjelper deg med alt fra vond nakke og hodepine til svimmelhet – feltet jeg har fordypet meg mest i."
+hvemErJeg: |-
   ## Hvem er jeg
 
-  Jeg ble autorisert som kiropraktor i 2015 og har siden jobbet med pasienter i alle aldre – fra idrettsutøvere og folk i fullt arbeid til seniorer. I dag driver jeg {klinikk}, der jeg jobber sammen med kiropraktor Sara Nordanger.
+  Jeg ble autorisert som kiropraktor i 2015 og har siden jobbet med pasienter i alle aldre – fra idrettsutøvere og folk i fullt arbeid til seniorer. I dag driver jeg Fetsund kiropraktorsenter der jeg jobber sammen med kiropraktor Sara Nordanger.
 
   Som kiropraktor har jeg både sykmeldingsrett og henvisningsrett. Jeg kan sykmelde deg ved behov, og henvise til MR, røntgen og spesialist uten at du må via fastlegen først.
 
@@ -59,7 +59,7 @@ kurs:
     tekst: "«Svimmelhet i praksis», Norsk Kiropraktorforening"
   - ar: "2026"
     tekst: "Vestibulær rehabilitering"
-etterKurs: |
+etterKurs: |-
   Fagkongresser og høstkurs i Norsk Kiropraktorforening har i tillegg inkludert foredrag om akutt svimmelhet og krystallsyke.
 
   ## Der jeg lærer mest
@@ -70,14 +70,16 @@ etterKurs: |
 
   ## Annen etterutdanning
 
-  Kurs i dry needling (2015), hodepine, kjeveleddsplager (TMD), ultralyd og muskel- og skjeletthelse, i tillegg til jevnlige fagkongresser og kurs i regi av Norsk Kiropraktorforening. Oppdatert kurs i førstehjelp og hjertestarter (2025).
-utenfor: |
+  Kurs i dry needling (2015), funksjonell muskeltesting, kinesiotaping, hodepine, kjeveleddsplager (TMD), ultralyd og muskel- og skjeletthelse, i tillegg til jevnlige fagkongresser og kurs i regi av Norsk Kiropraktorforening. Oppdatert kurs i førstehjelp og hjertestarter (2025).
+utenfor: |-
   ## Utenfor klinikken
 
-  Jeg er født og oppvokst i Gansdalen, bare sju minutter fra klinikken. {klinikk} ligger altså i mitt eget nærmiljø.
+  Jeg er født og oppvokst i Gansdalen, bare sju minutter fra klinikken. Fetsund kiropraktorsenter ligger i min egen hjembygd.
 
-  Hjemme bor jeg med samboeren min og hunden vår, Luna. Har du vært hos meg, har du kanskje møtt henne allerede.
+  Hjemme bor jeg med samboeren min og hunden vår, Luna. Har du vært hos meg, har du kanskje møtt henne allerede, da hun er med til klinikken faster dager i løpet av uken.
 
-  Jeg er glad i å løpe og holde meg i form, helst ute i naturen, og trives godt på hesteryggen. Ellers er jeg frivillig i Røde Kors, og setter pris på en tur i teateret, gode middager med venner og å reise med samboeren min.
+  Jeg er glad i å løpe og holde meg i form, helst ute i naturen, og trives godt på hesteryggen. Ellers er jeg frivillig i Røde Kors, borettslaget jeg bor i og setter pris på en tur i teateret, gode middager med venner/familie og å reise med samboeren min.
 bestillTittel: "Vil du komme til meg?"
 ---
+
+
