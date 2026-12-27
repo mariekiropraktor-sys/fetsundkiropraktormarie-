@@ -34,7 +34,7 @@
     },
     {
       "source": "/skuldersmerter-for-under-og-etter-ett-kiropraktorbesok{/}?",
-      "destination": "https://fetsundkiropraktor.no/skuldersmerter-for-under-og-etter-ett-kiropraktorbesok/",
+      "destination": "/skuldersmerter/",
       "permanent": true
     },
     {
@@ -124,7 +124,7 @@
     },
     {
       "source": "/behandlingsomrade/skuldersmerter{/}?",
-      "destination": "https://fetsundkiropraktor.no/skuldersmerter-for-under-og-etter-ett-kiropraktorbesok/",
+      "destination": "/skuldersmerter/",
       "permanent": true
     },
     {

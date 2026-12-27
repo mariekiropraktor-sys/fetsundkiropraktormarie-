@@ -15,7 +15,7 @@ Språk: all UI-tekst og kodekommentarer på **norsk (bokmål)**.
 - **Krystallsykehjelpen**: eier krystallsyke i dybden (øvelser, video). Denne
   siden lenker dit, ikke omvendt.
 - **fetsundkiropraktor.no (klinikksiden)**: generelle plager og
-  behandlingsmetoder (unntak: hodepine og kjeve har egne sider her). Kortene for «Muskel- og leddplager» og «Slik behandler
+  behandlingsmetoder (unntak: hodepine, kjeve og skulder har egne sider her). Kortene for «Muskel- og leddplager» og «Slik behandler
   jeg» lenker dit. Ikke kopier klinikksidens tekster hit (dobbelt innhold).
 
 ## Tech stack
@@ -69,6 +69,10 @@ Fra designlerretet «Valgt retning» (kombinasjon av forslag A og B).
 ## Hodepine og kjeve (besluttet 9. okt. 2026)
 - Maries interessefelt nest etter svimmelhet. Egne fagsider /hodepine/ og /kjevesmerter/ her, ikke lenker til klinikksiden.
 - Forsidekortene Kjeve og Hodepine lenker hit (merket «Interessefelt»). Gamle /behandlingsomrade/hodepine/ og /behandlingsomrade/kjevesmerter/ videresendes hit.
+
+## Skulder (27. des. 2026)
+- Egen side /skuldersmerter/ (src/content/fagomrade/skuldersmerter.md) med Maries tre videoer. Forsidekortet Skulder og de gamle skulderadressene på dette domenet går hit.
+- Skulder er ikke merket «Interessefelt». Skulderinnlegg som er utkast vises på siden først når de publiseres.
 
 ## Gjenstår
 - Sanity-oppsett (prosjekt-ID fra Marie). Fagsidene i content/svimmelhet/ skal bli Sanity-typen «svimmelhetsside» (samme feltnavn).
