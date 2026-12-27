@@ -10,7 +10,9 @@ ingress: "Føles hodet «ute av synk» med kroppen når nakken er stiv og vond? 
 kortTekst: "Diffus, gyngende svimmelhet sammen med stiv og vond nakke eller hodepine. Henger ofte sammen med nedsatt funksjon i muskler og ledd."
 rekkefolge: 2
 bilde: "/bilder/blogg/nakkesvimmelhet-toppbilde.webp"
-bildeTekst: "Svimmel og vondt i nakken? Svimmelheten kan henge sammen med stivhet og spenninger i nakken. Bildet er laget med KI."
+bildeAlt: "Kvinne som sitter i en stol med hånden på nakken."
+bildeTekst: "Svimmelhet kan opptre sammen med stivhet og smerter i nakken."
+bildeKilde: "KI-generert illustrasjonsfoto."
 kjennetegn:
   - "Gyngende eller uvirkelig svimmelhet, ikke karusell"
   - "Stiv, vond nakke eller hodepine samtidig"

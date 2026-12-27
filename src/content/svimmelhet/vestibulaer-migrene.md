@@ -10,7 +10,9 @@ ingress: "Svimmel, gyngende eller ustø, men testen for krystallsyke er negativ?
 kortTekst: "Episoder med svimmelhet fra minutter til dager, med eller uten hodepine. En vanlig, men ofte oversett årsak."
 rekkefolge: 3
 bilde: "/bilder/vestibulaer-migrene-hero.webp"
-bildeTekst: "Svimmelhet kommer ikke alltid fra det indre øret."
+bildeAlt: "Kvinne ved en bærbar datamaskin holder hånden mot tinningen, med uskarpe omgivelser."
+bildeTekst: "Vestibulær migrene kan gi svimmelhet, også uten hodepine."
+bildeKilde: "Illustrasjonsfoto."
 kjennetegn:
   - "Episoder med svimmelhet som varer fra minutter til dager"
   - "Gynging, «båtfølelse» eller at gulvet beveger seg"
