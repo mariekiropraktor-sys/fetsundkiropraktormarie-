@@ -6,7 +6,9 @@ ingress: "Ved aktiv release-tøying holder jeg et fast trykk på en stram muskel
 kortTekst: "Trykk på en stram muskel mens du selv beveger, så muskelen tøyes ut under trykket."
 rekkefolge: 3
 bilde: "/bilder/fagartikler/aktiv-release-toying.webp"
-bildeTekst: "Behandler som holder trykk ved skulderen mens pasienten beveger armen. Illustrasjonsfoto laget med KI."
+bildeAlt: "Behandler som holder trykk ved skulderen mens pasienten beveger armen."
+bildeTekst: "Ved aktiv release-tøying kombineres trykk på muskelen med en bevegelse du selv gjør."
+bildeKilde: "KI-generert illustrasjonsfoto."
 kortFortalt:
   - "Jeg holder trykk på den stramme muskelen, mens du beveger leddet og tøyer muskelen ut."
   - "Metoden passer godt ved stramme muskler i nakke, kjeve, skuldre og hofter."

@@ -35,7 +35,9 @@ const svimmelhet = defineCollection({
     kortTekst: z.string(), // kort tekst på kortet på svimmelhetssiden
     rekkefolge: z.number().default(10),
     bilde: z.string().optional(),
-    bildeTekst: z.string().optional(),
+    bildeAlt: z.string().optional(), // beskrivelse av motivet for skjermlesere
+    bildeTekst: z.string().optional(), // synlig, pasientrettet bildetekst
+    bildeKilde: z.string().optional(), // f.eks. KI-generert illustrasjonsfoto
     kortFortalt: z.array(z.string()).default([]), // 3–4 punkter øverst på siden
     kjennetegn: z.array(z.string()).default([]), // «Kjenner du deg igjen?»-listen
     faq: z.array(z.object({ sporsmal: z.string(), svar: z.string() })).default([]),
@@ -55,7 +57,9 @@ const skulder = defineCollection({
     kortTekst: z.string(), // kort tekst på kortet under «Andre skulderplager»
     rekkefolge: z.number().default(10),
     bilde: z.string().optional(),
-    bildeTekst: z.string().optional(),
+    bildeAlt: z.string().optional(), // beskrivelse av motivet for skjermlesere
+    bildeTekst: z.string().optional(), // synlig, pasientrettet bildetekst
+    bildeKilde: z.string().optional(), // f.eks. KI-generert illustrasjonsfoto
     kortFortalt: z.array(z.string()).default([]), // 3–4 punkter øverst på siden
     kjennetegn: z.array(z.string()).default([]), // «Kjenner du deg igjen?»-listen
     faq: z.array(z.object({ sporsmal: z.string(), svar: z.string() })).default([]),
@@ -76,7 +80,9 @@ const behandlingsmetode = defineCollection({
     kortTekst: z.string(), // kort tekst på kortene under «Andre metoder»
     rekkefolge: z.number().default(10),
     bilde: z.string().optional(),
-    bildeTekst: z.string().optional(),
+    bildeAlt: z.string().optional(), // beskrivelse av motivet for skjermlesere
+    bildeTekst: z.string().optional(), // synlig, pasientrettet bildetekst
+    bildeKilde: z.string().optional(), // f.eks. KI-generert illustrasjonsfoto
     kortFortalt: z.array(z.string()).default([]), // 3–4 punkter øverst på siden
     brukesVed: z.array(z.string()).default([]), // «Brukes ofte ved»-listen i toppen
     faq: z.array(z.object({ sporsmal: z.string(), svar: z.string() })).default([]),
@@ -96,7 +102,9 @@ const fagomrade = defineCollection({
     beskrivelse: z.string(),
     ingress: z.string(),
     bilde: z.string().optional(),
-    bildeTekst: z.string().optional(),
+    bildeAlt: z.string().optional(), // beskrivelse av motivet for skjermlesere
+    bildeTekst: z.string().optional(), // synlig, pasientrettet bildetekst
+    bildeKilde: z.string().optional(), // f.eks. KI-generert illustrasjonsfoto
     kortFortalt: z.array(z.string()).default([]),
     kjennetegn: z.array(z.string()).default([]), // «Kjenner du deg igjen?»-listen
     typerTittel: z.string(), // overskrift over kortene, f.eks. «Typer hodepine»

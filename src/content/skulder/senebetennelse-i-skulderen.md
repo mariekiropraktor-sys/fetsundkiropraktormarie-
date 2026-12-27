@@ -6,7 +6,9 @@ ingress: "Gjør det vondt på utsiden av skulderen når du løfter armen eller b
 kortTekst: "Den vanligste årsaken. En sene i rotatorcuffen, oftest supraspinatussenen, er irritert eller overbelastet. Gir smerter på utsiden av skulderen når du løfter armen."
 rekkefolge: 1
 bilde: "/bilder/skulder/senebetennelse-i-skulderen.webp"
-bildeTekst: "Kvinne som kjenner ubehag på utsiden av skulderen når hun løfter armen. Illustrasjonsfoto laget med KI."
+bildeAlt: "Kvinne som kjenner ubehag på utsiden av skulderen når hun løfter armen."
+bildeTekst: "Gjør det vondt å løfte armen ut til siden? Det er et vanlig symptom ved senebetennelse i skulderen."
+bildeKilde: "KI-generert illustrasjonsfoto."
 kortFortalt:
   - "Senebetennelse i skulderen kalles også tendinopati. Oftest er det supraspinatussenen som er irritert."
   - "Det vanligste tegnet er smerter på utsiden av skulderen eller overarmen når du løfter armen."

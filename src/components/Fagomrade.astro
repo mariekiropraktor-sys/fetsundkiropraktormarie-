@@ -49,10 +49,10 @@ const strukturerteData = [
 ];
 ---
 
-<Layout title={d.seoTittel} description={d.beskrivelse} image={d.bilde} type="article">
+<Layout title={d.seoTittel} description={d.beskrivelse} image={d.bilde} imageAlt={d.bildeAlt} type="article">
   <script type="application/ld+json" set:html={JSON.stringify(strukturerteData)} slot="head" />
 
-  <SideHode tittel={d.tittel} ingress={d.ingress} heroBilde={heroBilde} heroBildeTekst={d.bildeTekst} smuler={[{ navn: d.tittel }]}>
+  <SideHode tittel={d.tittel} ingress={d.ingress} heroBilde={heroBilde} heroBildeTekst={d.bildeTekst} heroBildeAlt={d.bildeAlt} heroBildeKilde={d.bildeKilde} smuler={[{ navn: d.tittel }]}>
     <div class="btn-row">
       <a class="btn" href={site.booking}>Bestill time</a>
       <a class="btn btn--ghost" href={site.telefonLenke}>Ring {site.telefon}</a>
@@ -98,8 +98,10 @@ const strukturerteData = [
       {
         d.bilde && !heroBilde && (
           <figure class="fag-bilde">
-            <img class="photo" src={d.bilde} alt={d.bildeTekst ?? ""} loading="lazy" />
-            {d.bildeTekst && <figcaption>{d.bildeTekst}</figcaption>}
+            <img class="photo" src={d.bilde} alt={d.bildeAlt ?? d.bildeTekst ?? ""} loading="lazy" />
+            {(d.bildeTekst || d.bildeKilde) && (
+              <figcaption>{d.bildeTekst}{d.bildeKilde && <span>{d.bildeTekst ? " · " : ""}{d.bildeKilde}</span>}</figcaption>
+            )}
           </figure>
         )
       }

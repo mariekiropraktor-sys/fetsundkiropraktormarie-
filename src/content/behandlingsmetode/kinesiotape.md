@@ -6,7 +6,9 @@ ingress: "Kinesiotape er en tynn, elastisk tape som festes på huden. Den gir st
 kortTekst: "Elastisk tape som gir støtte og en påminnelse om holdningen mellom behandlingene."
 rekkefolge: 2
 bilde: "/bilder/fagartikler/kinesiotape.webp"
-bildeTekst: "Behandler som fester elastisk kinesiotape over skulderen. Illustrasjonsfoto laget med KI."
+bildeAlt: "Behandler som fester elastisk kinesiotape over skulderen."
+bildeTekst: "Elastisk tape kan gi en følelse av støtte uten å låse bevegelsen."
+bildeKilde: "KI-generert illustrasjonsfoto."
 kortFortalt:
   - "Kinesiotape er elastisk tape som sitter på i noen dager og tåler dusj."
   - "Den kan gi en følelse av støtte og minne deg på holdningen i hverdagen."

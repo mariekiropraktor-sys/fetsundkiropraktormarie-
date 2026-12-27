@@ -16,8 +16,10 @@ interface Props {
   artikkel?: boolean; // ekstra luft nederst, så forsidebildet kan ligge over kanten
   heroBilde?: string;
   heroBildeTekst?: string;
+  heroBildeAlt?: string;
+  heroBildeKilde?: string;
 }
-const { tittel, ingress, smuler = [], artikkel = false, heroBilde, heroBildeTekst } = Astro.props;
+const { tittel, ingress, smuler = [], artikkel = false, heroBilde, heroBildeTekst, heroBildeAlt, heroBildeKilde } = Astro.props;
 const harSide = Astro.slots.has("side");
 ---
 
@@ -42,8 +44,13 @@ const harSide = Astro.slots.has("side");
     {
       heroBilde ? (
         <figure class="sidehode__hero-bilde">
-          <img class="photo" src={heroBilde} alt={heroBildeTekst ?? ""} width="1400" height="788" loading="eager" fetchpriority="high" />
-          {heroBildeTekst && <figcaption>{heroBildeTekst}</figcaption>}
+          <img class="photo" src={heroBilde} alt={heroBildeAlt ?? heroBildeTekst ?? ""} width="1400" height="788" loading="eager" fetchpriority="high" />
+          {(heroBildeTekst || heroBildeKilde) && (
+            <figcaption>
+              {heroBildeTekst}
+              {heroBildeKilde && <span class="sidehode__bildekilde">{heroBildeTekst ? " · " : ""}{heroBildeKilde}</span>}
+            </figcaption>
+          )}
         </figure>
       ) : harSide && (
         <div class="sidehode__side">
@@ -124,6 +131,9 @@ const harSide = Astro.slots.has("side");
     color: var(--muted);
     font-size: 14px;
     line-height: 1.45;
+  }
+  .sidehode__bildekilde {
+    font-size: 13px;
   }
   .sidehode__etter {
     padding-top: clamp(24px, 4vw, 40px);

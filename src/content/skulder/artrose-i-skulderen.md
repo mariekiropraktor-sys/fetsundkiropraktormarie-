@@ -6,7 +6,9 @@ ingress: "Artrose er slitasjeforandringer i et ledd. I skulderen kan det sitte t
 kortTekst: "Slitasjeforandringer i skulderleddet gir gjerne stivhet og dype smerter. Fra AC-leddet, ytterst på kragebeinet, sitter smerten ofte på toppen av skulderen."
 rekkefolge: 7
 bilde: "/bilder/skulder/artrose-i-skulderen.webp"
-bildeTekst: "Eldre kvinne som kjenner på oversiden av skulderen ved kragebeinet. Illustrasjonsfoto laget med KI."
+bildeAlt: "Eldre kvinne som kjenner på oversiden av skulderen ved kragebeinet."
+bildeTekst: "Ved artrose i AC-leddet sitter smerten ofte på toppen av skulderen, ytterst ved kragebeinet."
+bildeKilde: "KI-generert illustrasjonsfoto."
 kortFortalt:
   - "Artrose i skulderleddet gir gjerne stivhet, knirking og smerter dypt inne i skulderen."
   - "Artrose i AC-leddet gir oftest smerter på toppen av skulderen."
