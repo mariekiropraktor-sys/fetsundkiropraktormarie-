@@ -5,6 +5,8 @@ beskrivelse: "Stråler det fra nakken til skulder og arm, med prikking i fingren
 ingress: "Vondt i skulderen, smerter nedover armen og kanskje prikking i fingrene? Da kan det være en nerverot i nakken som er irritert. Det kan gjøre svært vondt, men de fleste blir bra uten operasjon."
 kortTekst: "En irritert nerverot i nakken, for eksempel ved nakkeprolaps, kan gi smerter i skulder og arm. Tegn på det er stråling forbi albuen og prikking i fingrene."
 rekkefolge: 8
+bilde: "/bilder/skulder/cervikal-radikulopati.webp"
+bildeTekst: "Mann som holder hånden mot nakken og skulderen ved skrivebordet. Illustrasjonsfoto laget med KI."
 kortFortalt:
   - "Cervikal radikulopati betyr at en nerverot i nakken er irritert eller i klem."
   - "Nakkeprolaps og trange forhold rundt nerven er de vanligste årsakene."

@@ -5,6 +5,8 @@ beskrivelse: "Plutselig veldig vondt i skulderen? Kalk i en sene kan gi sterke s
 ingress: "Skulderen var grei i går, og i dag får du nesten ikke løftet armen. Kalkskulder kan komme brått og gjøre svært vondt. Det er ikke farlig, og kalken løser seg ofte opp av seg selv."
 kortTekst: "Kalk i en av senene i rotatorcuffen kan gi plutselige og sterke smerter. Mange har også kalk uten å merke noe til det."
 rekkefolge: 5
+bilde: "/bilder/skulder/kalkskulder.webp"
+bildeTekst: "Kvinne som holder seg til skulderen på grunn av smerter. Illustrasjonsfoto laget med KI."
 kortFortalt:
   - "Kalkskulder betyr at det har lagt seg kalk i en av senene i skulderen."
   - "Mange har kalk uten smerter, så et funn på bildet er ikke alltid forklaringen."

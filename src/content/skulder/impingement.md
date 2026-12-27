@@ -5,6 +5,8 @@ beskrivelse: "Fått beskjed om at du har impingement eller trang skulder? Les hv
 ingress: "Har du fått beskjed om at noe er i klem i skulderen? Impingement er et navn mange får høre når det gjør vondt å løfte armen. I dag vet vi at det sjelden er så enkelt som at en sene sitter fast, og det er gode nyheter for deg."
 kortTekst: "Samlenavn på smerter fra sener og slimpose under skuldertaket, ofte verst når armen er midtveis opp. I dag tenker vi mer på overbelastning enn på at noe er i klem."
 rekkefolge: 2
+bilde: "/bilder/skulder/impingement.webp"
+bildeTekst: "Mann som kjenner skuldersmerter når han rekker opp mot en kjøkkenhylle. Illustrasjonsfoto laget med KI."
 kortFortalt:
   - "Impingement er et samlenavn på smerter fra sener og slimpose under skuldertaket. Subakromialt smertesyndrom er det nyere navnet."
   - "Det typiske tegnet er en «smertebue»: vondt når armen er midtveis opp, og mindre vondt over og under."

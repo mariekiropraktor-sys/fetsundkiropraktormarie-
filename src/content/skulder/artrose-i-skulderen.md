@@ -5,6 +5,8 @@ beskrivelse: "Stiv og verkende skulder, eller vondt på toppen av skulderen? Les
 ingress: "Artrose er slitasjeforandringer i et ledd. I skulderen kan det sitte to steder: i selve skulderleddet, eller i det lille AC-leddet på toppen. Du kan ikke trene bort artrosen, men du kan ofte få det bedre."
 kortTekst: "Slitasjeforandringer i skulderleddet gir gjerne stivhet og dype smerter. Fra AC-leddet, ytterst på kragebeinet, sitter smerten ofte på toppen av skulderen."
 rekkefolge: 7
+bilde: "/bilder/skulder/artrose-i-skulderen.webp"
+bildeTekst: "Eldre kvinne som kjenner på oversiden av skulderen ved kragebeinet. Illustrasjonsfoto laget med KI."
 kortFortalt:
   - "Artrose i skulderleddet gir gjerne stivhet, knirking og smerter dypt inne i skulderen."
   - "Artrose i AC-leddet gir oftest smerter på toppen av skulderen."
