@@ -1,7 +1,8 @@
 ---
 // Felles toppfelt for alle undersider: lys turkis flate med ryggraden fra logoen.
 // Bruk: <SideHode tittel="…" ingress="…" smuler={[{ navn: "Svimmelhet", lenke: "/svimmelhet/" }]}>
-//   knapper o.l. i standard-slot, og evt. et kort/bilde i slot="side"
+//   knapper o.l. i standard-slot, og evt. et kort/bilde i slot="side".
+//   Med heroBilde vises bildet i toppfeltet og sidekortet rett under.
 import Ryggrad from "./Ryggrad.astro";
 
 interface Smule {
@@ -13,12 +14,14 @@ interface Props {
   ingress?: string;
   smuler?: Smule[];
   artikkel?: boolean; // ekstra luft nederst, så forsidebildet kan ligge over kanten
+  heroBilde?: string;
+  heroBildeTekst?: string;
 }
-const { tittel, ingress, smuler = [], artikkel = false } = Astro.props;
+const { tittel, ingress, smuler = [], artikkel = false, heroBilde, heroBildeTekst } = Astro.props;
 const harSide = Astro.slots.has("side");
 ---
 
-<header class:list={["sidehode", { "sidehode--artikkel": artikkel, "sidehode--side": harSide }]}>
+<header class:list={["sidehode", { "sidehode--artikkel": artikkel, "sidehode--side": harSide || !!heroBilde, "sidehode--hero": !!heroBilde }]}>
   <Ryggrad />
   <div class="wrap sidehode__inner">
     <div class="sidehode__tekst">
@@ -37,7 +40,12 @@ const harSide = Astro.slots.has("side");
       <slot />
     </div>
     {
-      harSide && (
+      heroBilde ? (
+        <figure class="sidehode__hero-bilde">
+          <img class="photo" src={heroBilde} alt={heroBildeTekst ?? ""} width="1400" height="788" loading="eager" fetchpriority="high" />
+          {heroBildeTekst && <figcaption>{heroBildeTekst}</figcaption>}
+        </figure>
+      ) : harSide && (
         <div class="sidehode__side">
           <slot name="side" />
         </div>
@@ -45,6 +53,14 @@ const harSide = Astro.slots.has("side");
     }
   </div>
 </header>
+
+{
+  heroBilde && harSide && (
+    <div class="wrap sidehode__etter">
+      <slot name="side" />
+    </div>
+  )
+}
 
 <style>
   .sidehode {
@@ -67,6 +83,50 @@ const harSide = Astro.slots.has("side");
     .sidehode--side .sidehode__inner {
       grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
     }
+    .sidehode--hero .sidehode__inner {
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+    }
+    .sidehode__etter :global(ul) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @media (max-width: 899px) {
+    /* På mobil skal toppbildet komme rett under tittelen, før ingress og knapper. */
+    .sidehode--hero .sidehode__inner {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 18px;
+    }
+    .sidehode--hero .sidehode__tekst {
+      display: contents;
+    }
+    .sidehode--hero .sidehode__hero-bilde {
+      order: 1;
+    }
+    .sidehode--hero .sidehode__ingress {
+      order: 2;
+    }
+    .sidehode--hero :global(.btn-row) {
+      order: 3;
+    }
+  }
+  .sidehode__hero-bilde {
+    margin: 0;
+    min-width: 0;
+  }
+  .sidehode__hero-bilde img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+  .sidehode__hero-bilde figcaption {
+    margin-top: 8px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.45;
+  }
+  .sidehode__etter {
+    padding-top: clamp(24px, 4vw, 40px);
   }
   .sidehode__tekst {
     display: flex;

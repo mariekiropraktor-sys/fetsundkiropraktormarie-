@@ -15,6 +15,7 @@ export async function getStaticPaths() {
 
 const { side } = Astro.props;
 const d = side.data;
+const heroBilde = d.bilde;
 const { Content } = await render(side);
 
 // «Andre skulderplager»: de andre diagnosesidene
@@ -54,7 +55,7 @@ const strukturerteData = [
 <Layout title={d.seoTittel} description={d.beskrivelse} image={d.bilde} type="article">
   <script type="application/ld+json" set:html={JSON.stringify(strukturerteData)} slot="head" />
 
-  <SideHode tittel={d.tittel} ingress={d.ingress} smuler={[{ navn: "Skuldersmerter", lenke: "/skuldersmerter/" }, { navn: d.tittel }]}>
+  <SideHode tittel={d.tittel} ingress={d.ingress} heroBilde={heroBilde} heroBildeTekst={d.bildeTekst} smuler={[{ navn: "Skuldersmerter", lenke: "/skuldersmerter/" }, { navn: d.tittel }]}>
     <div class="btn-row">
       <a class="btn" href={site.booking}>Bestill time</a>
       <a class="btn btn--ghost" href={site.telefonLenke}>Ring {site.telefon}</a>
@@ -76,7 +77,7 @@ const strukturerteData = [
   <section class="section section--white">
     <article class="wrap fag-tekst">
       {
-        d.bilde && (
+        d.bilde && !heroBilde && (
           <figure class="fag-bilde">
             <img class="photo" src={d.bilde} alt={d.bildeTekst ?? ""} loading="eager" fetchpriority="high" />
             {d.bildeTekst && <figcaption>{d.bildeTekst}</figcaption>}
