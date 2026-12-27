@@ -6,7 +6,9 @@ ingress: "En rift i en av senene i skulderen høres alvorlig ut, men mange klare
 kortTekst: "En delvis eller hel rift i en sene, etter et fall eller gradvis med alderen. Kan gjøre armen svak. Mister du plutselig kraft etter et fall, bør du undersøkes samme dag."
 rekkefolge: 6
 bilde: "/bilder/skulder/rotatorcuff-ruptur.webp"
-bildeTekst: "Mann som støtter armen med den andre hånden ved løft. Illustrasjonsfoto laget med KI."
+bildeAlt: "Mann som støtter armen med den andre hånden ved løft."
+bildeTekst: "En seneskade kan gjøre det tungt å løfte armen, særlig hvis kraften er redusert."
+bildeKilde: "KI-generert illustrasjonsfoto."
 kortFortalt:
   - "En rift i rotatorcuffen kan være delvis eller hel, og komme brått eller gradvis."
   - "Plutselig svak arm etter et fall bør undersøkes samme dag."

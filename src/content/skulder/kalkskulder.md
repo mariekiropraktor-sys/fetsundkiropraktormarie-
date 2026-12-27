@@ -6,7 +6,9 @@ ingress: "Skulderen var grei i går, og i dag får du nesten ikke løftet armen.
 kortTekst: "Kalk i en av senene i rotatorcuffen kan gi plutselige og sterke smerter. Mange har også kalk uten å merke noe til det."
 rekkefolge: 5
 bilde: "/bilder/skulder/kalkskulder.webp"
-bildeTekst: "Kvinne som holder seg til skulderen på grunn av smerter. Illustrasjonsfoto laget med KI."
+bildeAlt: "Kvinne som holder seg til skulderen på grunn av smerter."
+bildeTekst: "Kalk i en skuldersene kan gi plutselige og sterke smerter, men kalk kan også finnes uten plager."
+bildeKilde: "KI-generert illustrasjonsfoto."
 kortFortalt:
   - "Kalkskulder betyr at det har lagt seg kalk i en av senene i skulderen."
   - "Mange har kalk uten smerter, så et funn på bildet er ikke alltid forklaringen."

@@ -6,7 +6,9 @@ ingress: "En irritert slimpose kan gjøre det vondt å ligge på siden, løfte a
 kortTekst: "Slimposen over senene blir hoven og øm. Plagene ligner på senebetennelse, og ofte er det litt av begge deler. Kan gjøre det vondt å ligge på siden."
 rekkefolge: 3
 bilde: "/bilder/skulder/slimposebetennelse.webp"
-bildeTekst: "Kvinne som sitter på sengekanten og holder seg over den vonde skulderen. Illustrasjonsfoto laget med KI."
+bildeAlt: "Kvinne som sitter på sengekanten og holder seg over den vonde skulderen."
+bildeTekst: "En irritert slimpose kan gjøre det vondt å ligge på den vonde skulderen."
+bildeKilde: "KI-generert illustrasjonsfoto."
 kortFortalt:
   - "Slimposen er en tynn pute som lar senene gli lett. Når den blir irritert, kalles det bursitt."
   - "Det er vanlig å ha irritert sene og slimpose samtidig."

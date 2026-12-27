@@ -6,7 +6,9 @@ ingress: "Skulderen blir vondere og stivere uke for uke, og du skjønner ikke hv
 kortTekst: "Leddkapselen blir betent og stram. Skulderen blir gradvis vond og stiv i alle retninger, også når andre prøver å bevege armen. Varer ofte 1–2 år, men de fleste blir bra."
 rekkefolge: 4
 bilde: "/bilder/skulder/frossen-skulder.webp"
-bildeTekst: "Kvinne som forsøker å føre hånden bak ryggen ved begrenset bevegelighet i skulderen. Illustrasjonsfoto laget med KI."
+bildeAlt: "Kvinne som forsøker å føre hånden bak ryggen ved begrenset bevegelighet i skulderen."
+bildeTekst: "Ved frossen skulder er skulderen stiv i flere retninger, også når noen andre prøver å bevege armen."
+bildeKilde: "KI-generert illustrasjonsfoto."
 kortFortalt:
   - "Ved frossen skulder blir leddkapselen betent, og skulderen blir stiv i alle retninger."
   - "Kjennetegnet er at armen er stiv også når noen andre prøver å bevege den."

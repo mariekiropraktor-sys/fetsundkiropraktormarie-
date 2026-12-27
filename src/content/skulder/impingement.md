@@ -6,7 +6,9 @@ ingress: "Har du fått beskjed om at noe er i klem i skulderen? Impingement er e
 kortTekst: "Samlenavn på smerter fra sener og slimpose under skuldertaket, ofte verst når armen er midtveis opp. I dag tenker vi mer på overbelastning enn på at noe er i klem."
 rekkefolge: 2
 bilde: "/bilder/skulder/impingement.webp"
-bildeTekst: "Mann som kjenner skuldersmerter når han rekker opp mot en kjøkkenhylle. Illustrasjonsfoto laget med KI."
+bildeAlt: "Mann som kjenner skuldersmerter når han rekker opp mot en kjøkkenhylle."
+bildeTekst: "Smerten kommer gjerne midt i løftet, for eksempel når du rekker opp etter noe."
+bildeKilde: "KI-generert illustrasjonsfoto."
 kortFortalt:
   - "Impingement er et samlenavn på smerter fra sener og slimpose under skuldertaket. Subakromialt smertesyndrom er det nyere navnet."
   - "Det typiske tegnet er en «smertebue»: vondt når armen er midtveis opp, og mindre vondt over og under."
