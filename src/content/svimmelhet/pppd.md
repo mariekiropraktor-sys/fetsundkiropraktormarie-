@@ -2,6 +2,8 @@
 tittel: "PPPD – vedvarende svimmelhet"
 seoTittel: "PPPD – vedvarende gynging og ustøhet"
 beskrivelse: "Gyngende og ustø nesten hver dag i månedsvis? PPPD er en vanlig årsak til langvarig svimmelhet, og den kan behandles. Kiropraktor Marie Hermansen i Fetsund utreder og hjelper deg."
+bilde: "/bilder/fagartikler/pppd.webp"
+bildeTekst: "Kvinne i en dagligvarebutikk med mange synsinntrykk, en situasjon som kan være krevende ved PPPD. Illustrasjonsfoto laget med KI."
 kortFortalt:
   - "PPPD er gynging og ustøhet de fleste dager i minst tre måneder, ofte etter en annen svimmelhetstilstand."
   - "Det er verst når du står og går, og i butikker, trafikk og foran skjerm."
