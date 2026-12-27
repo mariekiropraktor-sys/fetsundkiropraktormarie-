@@ -5,6 +5,8 @@ beskrivelse: "Svak eller vond arm etter et fall? Les om rift i rotatorcuffen, fo
 ingress: "En rift i en av senene i skulderen høres alvorlig ut, men mange klarer seg godt med trening. Det viktigste er å skille mellom en ny skade etter et fall og en rift som har kommet gradvis med alderen."
 kortTekst: "En delvis eller hel rift i en sene, etter et fall eller gradvis med alderen. Kan gjøre armen svak. Mister du plutselig kraft etter et fall, bør du undersøkes samme dag."
 rekkefolge: 6
+bilde: "/bilder/skulder/rotatorcuff-ruptur.webp"
+bildeTekst: "Mann som støtter armen med den andre hånden ved løft. Illustrasjonsfoto laget med KI."
 kortFortalt:
   - "En rift i rotatorcuffen kan være delvis eller hel, og komme brått eller gradvis."
   - "Plutselig svak arm etter et fall bør undersøkes samme dag."

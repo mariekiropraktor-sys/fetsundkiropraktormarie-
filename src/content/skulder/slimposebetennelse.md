@@ -5,6 +5,8 @@ beskrivelse: "Vondt å ligge på skulderen? Slimposebetennelse (bursitt) kan gi 
 ingress: "En irritert slimpose kan gjøre det vondt å ligge på siden, løfte armen og sove. Noen får en murrende verk over tid, andre får brå og sterke smerter. Her får du vite hva det er, og hva som hjelper."
 kortTekst: "Slimposen over senene blir hoven og øm. Plagene ligner på senebetennelse, og ofte er det litt av begge deler. Kan gjøre det vondt å ligge på siden."
 rekkefolge: 3
+bilde: "/bilder/skulder/slimposebetennelse.webp"
+bildeTekst: "Kvinne som sitter på sengekanten og holder seg over den vonde skulderen. Illustrasjonsfoto laget med KI."
 kortFortalt:
   - "Slimposen er en tynn pute som lar senene gli lett. Når den blir irritert, kalles det bursitt."
   - "Det er vanlig å ha irritert sene og slimpose samtidig."
