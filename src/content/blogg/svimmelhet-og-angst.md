@@ -18,6 +18,8 @@ forfatter: "Marie Hermansen"
 
 Dette er en sammenheng jeg er opptatt av når jeg undersøker pasienter med svimmelhet. Det er naturlig å bli redd når balansen plutselig svikter. Samtidig vil jeg finne ut *hvorfor* du er svimmel, og ikke automatisk forklare symptomene med stress. Svimmelheten er reell, også når uro er med på å forsterke den.
 
+Lurer du på hva som kan gi svimmelhet generelt? Les mer i [Hvorfor blir man svimmel?](/hvorfor-blir-jeg-svimmel/)
+
 ## Hvorfor henger svimmelhet og angst sammen?
 
 For å holde balansen bruker hjernen informasjon fra balanseorganet i det indre øret, synet og sanser i muskler og ledd. Hjernen må hele tiden tolke og samordne disse signalene.
