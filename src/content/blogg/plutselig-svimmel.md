@@ -10,8 +10,8 @@ kortFortalt:
 date: 2026-12-31
 tema: svimmelhet
 forfatter: "Marie Hermansen"
-utkast: true
-forslag: true
+image: "/bilder/blogg/plutselig-svimmel-mybfovxi.jpg"
+bildeTekst: "Bildet er laget med KI."
 ---
 
 Du snur deg i sengen, reiser deg fra sofaen eller ser opp, og plutselig snurrer det eller går rundt for deg. Etter noen sekunder er det over. Å bli **plutselig svimmel i noen sekunder** er noe jeg hører om nesten hver uke, og de fleste gangene finnes det en forklaring som kan undersøkes og behandles. Som kiropraktor med svimmelhet som spesialfelt tester jeg for krystallsyke, måler blodtrykket liggende og stående, ser på øyebevegelsene og balansen og undersøker nakken. Du trenger ikke henvisning, og jeg henviser videre når det trengs.
@@ -49,6 +49,7 @@ Rask pust ved stress eller uro kan gi korte stunder med ørhet (les mer i [Svimm
 <li>Anfallene blir hyppigere eller kraftigere, eller du faller og slår hodet (særlig hvis du bruker blodfortynnende): søk hjelp samme dag, hos meg, fastlegen eller legevakt.</li>
 </ul>
 <p>Svimmelhet sammen med talevansker, skjev munn, lammelser, nummenhet, dobbeltsyn, brystsmerter eller plutselig kraftig og vedvarende svimmelhet: ring 113, også hvis tegnene går over. Les mer i <a href="/nar-er-svimmelhet-farlig/">Når er svimmelhet farlig?</a></p>
+
 </div>
 
 ## Dette kan du gjøre selv
@@ -63,6 +64,7 @@ Rask pust ved stress eller uro kan gi korte stunder med ørhet (les mer i [Svimm
 <li>Bruker du blodtrykksmedisin, ikke slutt selv. Ta det heller opp med fastlegen eller apoteket.</li>
 <li>Kjenner du deg ustø, vær ekstra forsiktig i trapper og ikke kjør bil før det har gitt seg.</li>
 </ul>
+
 </div>
 
 ## Slik undersøker og behandler jeg korte anfall med svimmelhet
@@ -102,4 +104,5 @@ Blir du plutselig svimmel i noen sekunder, og vil vite hvorfor? Vent ikke i fler
 <li>Freeman m.fl. (2011): Consensus statement on the definition of orthostatic hypotension. Clinical Autonomic Research</li>
 <li>Strupp m.fl. (2016): Vestibular paroxysmia: Diagnostic criteria. Journal of Vestibular Research</li>
 </ul>
+
 </div>
