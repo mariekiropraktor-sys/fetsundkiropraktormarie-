@@ -18,11 +18,11 @@ Blir du svimmel når du snur hodet, og lurer på om det er nakken eller krystall
 
 ## Hva er krystallsyke?
 
-[Krystallsyke](https://krystallsykehjelpen.no/) (BPPV) sitter i det indre øret. Små kalkkrystaller har løsnet og havnet i en av buegangene, som registrerer hodets bevegelser. Når du endrer hodets stilling i forhold til tyngdekraften, beveger krystallene seg og sender feil signal til hjernen.
+Krystallsyke (BPPV) sitter i det indre øret. Små kalkkrystaller har løsnet og havnet i en av buegangene, som registrerer hodets bevegelser. Når du endrer hodets stilling i forhold til tyngdekraften, beveger krystallene seg og sender feil signal til hjernen.
 
 Resultatet er en kraftig, kortvarig karusellfølelse. Den kommer typisk når du legger deg ned, snur deg i senga, ser opp eller bøyer deg fram. Anfallet varer som regel under ett minutt, men kan gi kvalme og en uvelfølelse som henger igjen.
 
-Krystallsyke er den vanligste årsaken til svimmelhet fra balanseorganet. Omtrent 2–3 av 100 får det i løpet av livet, og risikoen øker med alderen.
+Krystallsyke er den vanligste årsaken til svimmelhet fra balanseorganet. Omtrent 2–3 av 100 får det i løpet av livet, og risikoen øker med alderen. [Les mer om krystallsyke](https://krystallsykehjelpen.no/svimmelhet/krystallsyke/) på krystallsykehjelpen.no.
 
 ## Hva er nakkesvimmelhet?
 
