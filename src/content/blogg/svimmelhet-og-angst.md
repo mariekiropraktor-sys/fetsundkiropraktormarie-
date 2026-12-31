@@ -1,7 +1,7 @@
 ---
 title: "Svimmelhet og angst – når svimmelheten og uroen forsterker hverandre"
-seoTittel: "Svimmelhet og angst – årsaker og hva som hjelper"
-description: "Svimmelhet og angst henger ofte sammen. Les hvorfor svimmelhet kan gi uro, hvordan angst kan gi svimmelhet, og hva som hjelper deg ut av den onde sirkelen."
+seoTittel: "Svimmelhet og angst: årsaker og hva som kan hjelpe"
+description: "Svimmel av stress eller angst? Kiropraktor Marie Hermansen forklarer hvordan stress kan gi svimmelhet, hva som kan hjelpe og når du bør kontakte lege."
 kortFortalt:
   - "Balansesystemet og hjernens alarmsystem er tett koblet. Derfor kan svimmelhet gi uro, og uro kan gi svimmelhet."
   - "Et svimmelhetsanfall kan føre til bekymring og unngåelse av bevegelser eller situasjoner. Det kan gjøre det vanskeligere å venne seg til bevegelse."
