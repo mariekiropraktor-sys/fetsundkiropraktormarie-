@@ -14,7 +14,7 @@ bildeTekst: "Bildet er laget med KI."
 forfatter: "Marie Hermansen"
 ---
 
-Våkner du med stram kjeve, ømme tenner eller hodepine i tinningene? Eller oppdager du at du sitter og biter tennene hardt sammen foran skjermen? Da kan det handle om **tanngnissing** eller tannpress, det fagfolk kaller *bruksisme*. Det er svært vanlig, og for mange er det ikke noe problem i det hele tatt. Men hos noen gir det kjevesmerter, hodepine og slitte tenner. Her forklarer jeg hva tanngnissing er, hvorfor det skjer, og hva du kan gjøre selv.
+Våkner du med stram kjeve, ømme tenner eller hodepine i tinningene? Eller oppdager du at du sitter og biter tennene hardt sammen foran skjermen? Da kan det handle om **tanngnissing** eller tannpress, det fagfolk kaller *bruksisme*. Det er svært vanlig, og for mange er det ikke noe problem i det hele tatt. Men hos noen gir det kjevesmerter, hodepine og slitte tenner. Hvorfor man gnisser tenner, har sjelden én enkelt forklaring: stress, søvnen og vaner spiller ofte inn. Her forklarer jeg hva tanngnissing er, hvorfor det skjer, og hva du kan gjøre selv.
 
 ## Hva er tanngnissing?
 
@@ -48,6 +48,12 @@ Mange har ingen plager. Andre kjenner:
 - spenninger i nakke og skuldre
 
 Kjenner du deg igjen? Typiske tegn er at kjeven er stram når du våkner, at tennene ligger mot hverandre når du konsentrerer deg, eller at noen har hørt deg skjære tenner om natten.
+
+## Tanngnissing, hodepine og spente kjevemuskler
+
+Tyggemusklene sitter på kinnet og ved tinningen. Når de jobber store deler av natten, eller du biter sammen mye på dagen, kan de bli overarbeidet og ømme, akkurat som andre muskler. Smerten kjennes ofte i tinningene, rundt øret og i kjeven, og kan minne om en stram spenningshodepine. Derfor merker mange det mest når de våkner. Les mer om [hodepine om morgenen](/hodepine-om-morgenen/) og andre årsaker til den.
+
+Spente kjevemuskler henger også ofte sammen med stram nakke og skuldre. Tanngnissing er likevel ikke alltid forklaringen på hodepinen, så det er lurt å se på hele bildet. Har du vondt i kjeven over tid, kan du lese mer om [kjevesmerter](/kjevesmerter/).
 
 ## Hva kan du gjøre selv med tanngnissing og tannpress?
 
