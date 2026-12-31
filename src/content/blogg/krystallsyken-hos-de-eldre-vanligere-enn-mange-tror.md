@@ -59,4 +59,6 @@ Behandlingen er den samme som hos yngre: rolige manøvrer som flytter krystallen
 
 Det har flere forklaringer. Har plagene vart lenge, tar det gjerne litt lengre tid å bli kvitt dem. En stiv nakke kan gjøre det vanskelig å komme i de stillingene manøvrene krever, så jeg tilpasser dem til det kroppen tåler. Aldersforandringer i balanseorganet spiller også inn. Derfor trenger noen et par oppfølgingstimer, og balanseøvelser kan gjøre deg tryggere på beina.
 
+Langvarig krystallsyke rammer ikke bare eldre. De vanligste grunnene til at den kan vare lenge, har jeg skrevet om på Krystallsykehjelpen: [Hvorfor varer krystallsyken min så lenge?](https://krystallsykehjelpen.no/blogg/hvorfor-varer-krystallsyken-min-sa-lenge/)
+
 Målet er ikke bare å bli kvitt svimmelheten, men at du igjen tør å bevege deg som før.
