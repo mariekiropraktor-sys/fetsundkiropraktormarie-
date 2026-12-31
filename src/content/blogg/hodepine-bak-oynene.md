@@ -27,6 +27,14 @@ Nervene fra de øverste leddene i nakken kobles sammen med trigeminusnerven i hj
 
 Det er sjelden selve øyet som er problemet. Mønsteret, altså hvordan hodepinen kjennes, når den kommer og hva som følger med, sier mer enn hvor den sitter.
 
+## Hodepine i pannen og trykk bak øyet
+
+Mange beskriver hodepinen som et **trykk bak øyet** som brer seg ut i pannen eller mot tinningen. Kjenner du **hodepine i pannen og bak øynene** på begge sider, gjerne som et stramt bånd, passer det ofte med spenningshodepine. Stramme muskler i pannen, tinningen og øverst i nakken kan gi et slikt trykk, særlig etter lange dager foran skjermen eller i perioder med mye stress.
+
+Sitter smerten på én side, bak øyet og i tinningen, og dunker den, kan det være migrene. Trykk i pannen og bak øynene som kommer etter en forkjølelse og blir verre når du bøyer deg fremover, kan komme fra bihulene. Ømme punkter i tyggemusklene og i muskelen på siden av halsen (sternocleidomastoideus) kan også gi smerte i pannen og rundt øyet.
+
+Plutselig, kraftig hodepine, synsforstyrrelser eller lammelser krever rask legehjelp. Ring 113 eller kontakt legevakt med en gang.
+
 ## Vanlige årsaker til hodepine bak øynene
 
 ### Øvre del av nakken
