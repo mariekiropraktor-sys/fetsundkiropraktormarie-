@@ -14,13 +14,13 @@ bildeTekst: "Bildet er laget med KI."
 forfatter: "Marie Hermansen"
 ---
 
-Har du vondt i kjeven når du tygger, gjesper eller våkner om morgenen? Da er du langt fra alene. Smerter i kjeven og kjeveleddet er vanlig, og hos de fleste skyldes plagene muskler og ledd som er overbelastet, ikke noe farlig. Den gode nyheten er at mye kan bli bedre med enkle grep i hverdagen, og at det finnes god hjelp å få når plagene henger igjen.
+Har du vondt i kjeven når du tygger, gjesper eller våkner om morgenen? Da er du langt fra alene. Smerter i kjeven og kjeveleddet er vanlig, og hos de fleste skyldes plagene muskler og ledd som er overbelastet, ikke noe farlig. Den gode nyheten er at mye kan bli bedre med enkle grep i hverdagen, og at det finnes god hjelp å få når plagene henger igjen. Hvordan jeg undersøker og behandler kjeven, kan du lese om på siden om [kjevesmerter](/kjevesmerter/).
 
 ## Hvorfor får man vondt i kjeven?
 
 Kjeveleddet sitter rett foran øret og er et av leddene vi bruker mest: når vi snakker, tygger, svelger og gjesper. Rundt leddet ligger kraftige tyggemuskler. Fellesbetegnelsen for smerter og funksjonsplager her er **kjeveleddsplager** (på engelsk *temporomandibular disorders*, TMD).
 
-### Vanlige årsaker til kjevesmerter
+### Vanlige årsaker til vondt i kjeven
 
 - **Overbelastede tyggemuskler.** Den aller vanligste årsaken. Musklene kan bli ømme og stive, litt som en lårmuskel etter en lang tur.
 - **Tanngnissing og tannpress (bruksisme).** Mange presser tennene sammen uten å merke det, om natten, foran skjermen eller i stressede perioder.
@@ -68,7 +68,7 @@ En stor internasjonal retningslinje publisert i BMJ i 2023 anbefaler skånsomme,
 </ul>
 </div>
 
-## Hvordan kan en kiropraktor hjelpe ved kjevesmerter?
+## Hvordan kan en kiropraktor hjelpe når du har vondt i kjeven?
 
 Hos meg starter vi med en grundig samtale og undersøkelse av kjeve, nakke og holdning. Målet er å finne ut hva som sannsynligvis gir plagene, og utelukke tegn på noe som bør undersøkes av lege eller tannlege.
 
@@ -86,7 +86,7 @@ Nei, knepping uten smerter eller låsning er vanlig og som regel ufarlig. Får d
 
 Ja. Smerter fra tyggemusklene kan kjennes i tinningen og rundt øret, og kjeveplager forekommer ofte sammen med spenningshodepine og nakkesmerter.
 
-### Hvor lenge varer kjevesmerter?
+### Hvor lenge varer vondt i kjeven?
 
 Mange blir bedre i løpet av noen uker med egenråd. Varer plagene mer enn noen uker, eller kommer de stadig tilbake, er det fornuftig med en undersøkelse.
 
