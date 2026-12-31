@@ -111,6 +111,8 @@ Det kan gå over av seg selv i løpet av uker, men behandling med reposisjonerin
 
 Er du usikker på om svimmelheten din kommer fra nakken eller øret? Jeg tar imot pasienter med svimmelhet ved Fetsund Kiropraktorsenter, med kort vei fra Lillestrøm og resten av Nedre Romerike. [Bestill time](/bestill-svimmelhet/), så finner vi ut av det sammen.
 
+Vil du vite mer om stiv nakke og svimmelhet, kan du lese om [nakkesvimmelhet: årsaker, undersøkelse og behandling](/svimmelhet/nakkesvimmelhet/).
+
 <div class="boks boks--kilder">
 <p class="boks__tittel">Kilder</p>
 <ul>

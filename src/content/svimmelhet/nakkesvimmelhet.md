@@ -72,6 +72,17 @@ Et forløp jeg ser ganske ofte, går omtrent slik: Først kommer [krystallsyken]
 
 Forklaringen er enkel. Når hver hodebevegelse kan utløse et snurr, er det naturlig å holde nakken stiv for å beskytte seg. Krystallene kommer på plass, men spenningen blir sittende igjen, og med den en ny og annerledes svimmelhet.
 
+## Stiv nakke og svimmelhet
+
+Mange som kommer til meg, sier det samme: «Nakken er stiv, og jeg er svimmel.» Det kan henge sammen. Når musklene i nakken er spente over tid, beveger nakken seg mindre, og sensorene der sender mindre presise signaler til hjernen. Da kan du kjenne deg ør, gyngende eller ustø, ofte mest de dagene nakken er stivest, etter mange timer foran skjermen eller i perioder med mye stress.
+
+Stiv nakke og svimmelhet betyr likevel ikke alltid at nakken er årsaken. Svimmelheten kan komme fra øret, og nakken kan bli stiv fordi du holder hodet i ro for å slippe å bli svimmel. Når jeg undersøker deg, ser jeg derfor både på hvordan nakken beveger seg, hvor musklene er stramme og ømme, og på balansen og øyebevegelsene, slik at vi finner ut hva som kommer først.
+
+<div class="boks boks--advarsel">
+<p class="boks__tittel">Kontakt lege med en gang</p>
+<p>Ring lege eller legevakt (116 117) hvis svimmelheten kommer plutselig og er kraftig, eller kommer sammen med dobbeltsyn, talebesvær, lammelser eller nummenhet i ansiktet, armen eller beinet. Det samme gjelder svimmelhet etter en skade mot hodet eller nakken. Ved akutte tegn på hjerneslag: ring 113.</p>
+</div>
+
 ## Slik undersøker jeg
 
 Det finnes ingen enkelt test som bekrefter nakkesvimmelhet, så jeg ser på hele bildet. Vi starter med en samtale om hvordan svimmelheten kjennes, når den kommer og hva som gjør den verre. Deretter undersøker jeg bevegeligheten i nakken, muskler og ledd, og jeg tester balansen og øyebevegelsene med VNG-briller.
