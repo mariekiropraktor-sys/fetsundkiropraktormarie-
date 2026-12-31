@@ -180,4 +180,17 @@ const sideOmMarie = defineCollection({
   }),
 });
 
-export const collections = { blogg, svimmelhet, skulder, behandlingsmetode, fagomrade, sideKrystallsyke, sideSvimmelhet, sideOmMarie };
+// Kort beskjed øverst på forsiden (components/Beskjed.astro)
+const beskjed = defineCollection({
+  loader: fast("beskjed"),
+  schema: z.object({
+    aktiv: z.boolean().default(false), // slå beskjeden av og på
+    tekst: z.string(), // én kort setning
+    lenkeTekst: z.string().optional(), // valgfri lenke etter teksten
+    lenke: z.string().optional(),
+    fra: z.coerce.date().optional(), // første dag beskjeden vises (tom = med en gang)
+    til: z.coerce.date(), // siste dag beskjeden vises, så forsvinner den av seg selv
+  }),
+});
+
+export const collections = { blogg, svimmelhet, skulder, behandlingsmetode, fagomrade, sideKrystallsyke, sideSvimmelhet, sideOmMarie, beskjed };

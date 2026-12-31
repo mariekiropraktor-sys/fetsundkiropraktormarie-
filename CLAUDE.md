@@ -127,3 +127,7 @@ Fra designlerretet «Valgt retning» (kombinasjon av forslag A og B).
 
 ## Anonym telling av bestillinger (besluttet 8. des. 2026)
 - `components/BestillingsTelling.astro` (i Layout) sender til Kommandosentralen (`/api/telling`) når /bestill-time/ åpnes og når en bestillingslenke trykkes (timetype fra timeslotType). Ingen cookies eller ID-er, derfor uavhengig av samtykkebanneret. Nevnt på personvernsiden.
+
+## Beskjedstripe på forsiden (utkast, 31. des. 2026)
+- Tekst og datoer i `src/content/faste/beskjed/innhold.md`, vises av `components/Beskjed.astro`. Forsvinner av seg selv etter `til`-datoen.
+- Kun korte, praktiske beskjeder (ferie, åpningstider, ledige timer). Faglige nyheter hører hjemme i bloggen.

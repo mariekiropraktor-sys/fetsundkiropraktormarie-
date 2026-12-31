@@ -1,0 +1,49 @@
+---
+// Kort beskjed øverst på forsiden (ferie, endrede åpningstider o.l.).
+// Teksten ligger i src/content/faste/beskjed/innhold.md. Vises fra og med «fra» til og med «til».
+import { getEntry } from "astro:content";
+import { fyllInn } from "../lib/md";
+
+const b = (await getEntry("beskjed", "innhold"))?.data;
+const dag = (d?: Date) => d?.toISOString().slice(0, 10) ?? "";
+---
+
+{
+  b?.aktiv && b.tekst.trim() && (
+    <aside class="beskjed" aria-label="Beskjed fra klinikken" data-fra={dag(b.fra)} data-til={dag(b.til)} hidden>
+      <p class="wrap">
+        {fyllInn(b.tekst)}
+        {b.lenke && b.lenkeTekst && <a href={b.lenke}>{b.lenkeTekst} →</a>}
+      </p>
+    </aside>
+  )
+}
+
+{/* Siden er ferdigbygget, så datoen sjekkes i nettleseren (norsk tid). Kjøres med en gang, så innholdet ikke hopper. */}
+<script is:inline>
+  (() => {
+    const el = document.querySelector(".beskjed");
+    if (!el) return;
+    const idag = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Oslo" });
+    el.hidden = idag < el.dataset.fra || idag > el.dataset.til;
+  })();
+</script>
+
+<style>
+  .beskjed {
+    background: var(--teal-soft);
+    color: var(--ink);
+    text-align: center;
+    font-size: 16px;
+    line-height: 1.45;
+  }
+  .beskjed p {
+    padding-block: 12px;
+  }
+  .beskjed a {
+    color: var(--ink);
+    font-weight: 600;
+    white-space: nowrap;
+    margin-left: 6px;
+  }
+</style>
