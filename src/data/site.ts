@@ -155,8 +155,8 @@ const priserNye: Prisgruppe[] = [
     gruppe: "Svimmelhet",
     intro: "Svimmelhet har egne priser, fordi undersøkelsen og behandlingen tar mer tid og inkluderer VNG-briller.",
     timer: [
-      { navn: "Svimmelhetsundersøkelse", bestill: "svimmelhet", pris: "1 160 kr", tekst: "Grundig undersøkelse ved svimmelhet, ustøhet eller balanseplager, med VNG-briller og en plan for videre behandling." },
-      { navn: "Oppfølgende behandling – svimmelhet", bestill: "kalender", pris: "650 kr", tekst: "Oppfølging etter svimmelhetsundersøkelse. 20 minutter." },
+      { navn: "Svimmelhetsundersøkelse", bestill: "svimmelhet", pris: "1 200 kr", tekst: "Grundig undersøkelse ved svimmelhet, ustøhet eller balanseplager, med VNG-briller og en plan for videre behandling." },
+      { navn: "Oppfølgende behandling – svimmelhet", bestill: "kalender", pris: "670 kr", tekst: "Oppfølging etter svimmelhetsundersøkelse. 20 minutter." },
       { navn: "Utvidet konsultasjon – svimmelhet", bestill: "kalender", pris: "960 kr", tekst: "For eksisterende pasienter når svimmelheten trenger ekstra tid." },
     ],
   },
